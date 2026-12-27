@@ -1,0 +1,16 @@
+{
+  "name": "BuildMyFont",
+  "short_name": "BuildMyFont",
+  "description": "Describe a style, test two headlines and adjust kerning. Download a personal test TTF before choosing a commercial license.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#29d5bf",
+  "theme_color": "#29d5bf",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

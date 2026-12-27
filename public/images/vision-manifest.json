@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-27T09:15:03.685Z",
+  "assets": {
+    "/images/pair-gap.png": {
+      "path": "/images/pair-gap.png",
+      "width": 1200,
+      "height": 1200,
+      "orientation": "square",
+      "dominantColors": [
+        "#f8fdfb",
+        "#dcf7f3",
+        "#e0f9f4",
+        "#aac9c5",
+        "#88a9a6"
+      ],
+      "contentDescription": "Four dark teal slanted bars form two horizontal pairs on a pale mint rectangle with white margins. The lower pair has a narrower gap than the upper pair.",
+      "subjectTags": [
+        "geometric",
+        "slanted-bars",
+        "negative-space",
+        "spacing",
+        "teal",
+        "abstract"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 98,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-27T09:15:03.685Z",
+      "sourceEtag": "82e4bf042c22dd4227389d0f41fa9c39"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-27T09:15:03.685Z"
+  }
+}

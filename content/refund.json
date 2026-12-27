@@ -1,0 +1,60 @@
+{
+  "title": "BuildMyFont Refund Request",
+  "description": "What to send BuildMyFont about a duplicate charge, an unexpected renewal or a missing commercial font version. Keep card details out of the message.",
+  "h1": "BuildMyFont Refund Request",
+  "heroText": "Use the [BuildMyFont support form](/contact/) to request a refund. For help deciding whether to cancel as well, read the [refund and cancellation policy](/refunds/).",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "receipt",
+      "title": "Identify the payment",
+      "body": "Include your account email, receipt reference, charge date and amount. Leave out card numbers, passwords and bank statements."
+    },
+    {
+      "id": "issue",
+      "title": "Describe the problem",
+      "body": "Choose the details that fit your request so the owner can check the right transaction.",
+      "items": [
+        {
+          "title": "Duplicate charge",
+          "body": "List both payment references if available and say which purchase you intended to make."
+        },
+        {
+          "title": "Unexpected renewal",
+          "body": "Name the [subscription plan](/pricing/) and include the date of any earlier cancellation request."
+        },
+        {
+          "title": "Missing font version",
+          "body": "Give the file version if you know it and describe what happened when you tried to get the commercial version. Quote any error message without including client text."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "BuildMyFont Refund Request",
+        "url": "https://site.example/refund/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "BuildMyFont",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Refund Request",
+            "item": "https://site.example/refund/"
+          }
+        ]
+      }
+    ]
+  }
+}

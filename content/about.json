@@ -1,0 +1,56 @@
+{
+  "title": "About BuildMyFont",
+  "description": "See how BuildMyFont turns a style description into a font you can install, how to check the file and who runs the site.",
+  "h1": "About BuildMyFont",
+  "heroText": "BuildMyFont is for designers who want to try a lettering idea on a headline and keep typing in the same style as the wording changes.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "method",
+      "title": "From description to file",
+      "body": "The [AI font generator](/) reads your style prompt and creates an installable English TrueType font (TTF). In your browser, you can check character coverage across two headlines and see the exact position of each missing character."
+    },
+    {
+      "id": "proof",
+      "title": "Checking the saved spacing",
+      "body": "If the A and V in WAVE look too far apart, adjust the gap for that pair. Reload the new file version before downloading to see whether the change carried through."
+    },
+    {
+      "id": "scope",
+      "title": "What it leaves out",
+      "body": "BuildMyFont doesn’t match a typeface from a photograph or trace a handwriting sample. For permission to use a version in paid work, see the [commercial use terms](/terms/)."
+    },
+    {
+      "id": "owner",
+      "title": "Who runs BuildMyFont",
+      "body": "BuildMyFont is an independent site run by its owner. If a letter looks different after installation, [write to the owner](/contact/) with the font version and the app where you noticed it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "name": "About BuildMyFont",
+        "url": "https://site.example/about/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "BuildMyFont",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About BuildMyFont",
+            "item": "https://site.example/about/"
+          }
+        ]
+      }
+    ]
+  }
+}

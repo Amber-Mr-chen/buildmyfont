@@ -1,0 +1,222 @@
+{
+  "title": "Free AI Font Generator for Installable Fonts | BuildMyFont",
+  "description": "Looking for a free AI font generator? BuildMyFont uses style rules to make an English TTF. Test two headlines and check spacing before you download.",
+  "h1": "AI Font Generator",
+  "heroText": "Looking for an AI font generator that gives you an installable font? BuildMyFont turns a style description into an English TrueType file (TTF) you can download free for personal testing without signing in. Rule-based generation, not an AI model.",
+  "ctas": [
+    {
+      "label": "Generate font",
+      "href": "/#generator",
+      "primary": true
+    },
+    {
+      "label": "License this version",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "generator",
+      "title": "Describe the letter shapes",
+      "body": "Start with “Bold, narrow, rounded” for a heavy headline in a tight space. BuildMyFont draws the outlines in your browser from a letter skeleton, so each recognized word in the style prompt changes a specific part of the drawing.",
+      "items": [
+        {
+          "title": "Stroke weight",
+          "body": "Light leaves more white space inside letters like B. Bold thickens the strokes. If the small openings start to close at the size you need, try the lighter weight first."
+        },
+        {
+          "title": "Width",
+          "body": "Narrow gives each letter a slimmer shape. Wide spreads the shape out horizontally. Compare the O in both versions to see how the proportions change even when the height stays the same."
+        },
+        {
+          "title": "Slant",
+          "body": "Upright keeps vertical strokes straight. Italic tilts the letters forward. Look at the top of the last letter if your headline sits close to the edge of a label."
+        },
+        {
+          "title": "Stroke ends",
+          "body": "Square gives a stroke a flat cut. Rounded softens the ends. Compare the tips of a capital E, where the difference is easier to spot than on a closed shape."
+        },
+        {
+          "title": "Conflicting directions",
+          "body": "In “bold, wide, narrow” the last width wins. The tool flags the conflict and lists unfamiliar words. If nothing matches, revise the description or confirm the defaults before generating."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Find missing characters",
+      "body": "Use the font preview to check two headlines side by side in your design process. Character coverage includes 95 printable ASCII characters: uppercase and lowercase English letters, digits, a space, punctuation and basic symbols.",
+      "steps": [
+        {
+          "title": "Keep one line steady",
+          "body": "Leave “WAVE 24” as the first headline. The starting second line, “AVENUE To Go!”, gives you mixed case and an exclamation point. Compare the height of the digits in the first line with the capitals in the second."
+        },
+        {
+          "title": "Introduce an accent",
+          "body": "Replace the second line with “AV Toé”. Count the space as position three. The last letter, é, is at position six and has the character code U+00E9. Expect an empty box there rather than a borrowed letter from another font."
+        },
+        {
+          "title": "Check the wording",
+          "body": "For this exercise, remove the final é and check “AV To” again. For a real name like José, keep the correct spelling and choose a font that includes the accent. A paid plan won’t extend the alphabet."
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "title": "Check spacing inside the file",
+      "body": "Kerning changes the distance between particular letter pairs. If WAVE looks loose between W and A but the rest of the word reads well, tightening the whole line could crowd the V against the E.",
+      "steps": [
+        {
+          "title": "Compare at different sizes",
+          "body": "Inspect WA alongside AV and To at 24, 48 and 96 pixels. Look at the white triangle between the diagonal strokes. Judge the gap at the intended reading size, then use the larger view to check for touching edges."
+        },
+        {
+          "title": "Try a small correction",
+          "body": "Set WA to −40 thousandths of an em, where an em equals the font size. At 50 pixels that would bring A two pixels closer to W. This example changes how far the text advances after W only when A follows it."
+        },
+        {
+          "title": "Check a different pair",
+          "body": "Compare the before and after views of AV. Both letters can move left together in WAVE while their distance from each other stays the same. If the W now touches the A, undo that pair’s correction."
+        },
+        {
+          "title": "Verify the new version",
+          "body": "An edit makes the previous file out of date. BuildMyFont writes the pair into the font following [Microsoft’s pair positioning specification](https://learn.microsoft.com/en-us/typography/opentype/spec/gpos), reloads the actual download under a fresh name and measures the change in line width. Check that result before taking the file into another app."
+        }
+      ]
+    },
+    {
+      "id": "reuse",
+      "title": "Try a client revision",
+      "body": "Suppose the poster title changes from “WAVE 24” to “WAVE To”. A picture would fix the wording in place. With the installed typeface, you can type the revision as editable text in your layout.",
+      "steps": [
+        {
+          "title": "Install the test copy",
+          "body": "Open the downloaded file on your computer and use the system’s font installer. Reopen your design app if it was already running. Choose the version you just installed rather than an earlier draft with a similar name."
+        },
+        {
+          "title": "Test outside the browser",
+          "body": "Type the revised line in a fresh text layer. Enable the font’s own kerning rather than automatic optical spacing, which estimates gaps from shapes. Leave extra spacing across the line at zero. Some apps ignore the font’s pair settings."
+        },
+        {
+          "title": "Keep the approved draft",
+          "body": "Save a local project alongside the artwork. It records the drawing settings, pair adjustments and version information needed to reopen the design. Keep a copy before changing outlines or spacing, since either edit creates a new version."
+        },
+        {
+          "title": "Match the client delivery",
+          "body": "For commercial use, compare [licensed delivery plans](/pricing/). The certificate identifies the approved version and includes a digital fingerprint of the file. Match that fingerprint when rebuilding an earlier delivery instead of relying on filenames like Final or Final-2."
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "title": "Try your own headline",
+      "body": "Which word would you want to see on the first proof?"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I match lettering from a photo?",
+      "answer": "No. If you need an AI font generator that traces an image, this tool won’t reproduce the original lettering. See [how BuildMyFont works](/about/) to decide whether a new design would suit your project."
+    },
+    {
+      "question": "Can I start on my phone?",
+      "answer": "Yes. Save the test file on your phone and transfer it to your computer for the installation check. Keep the file intact rather than sending a screenshot of the sample."
+    },
+    {
+      "question": "Does the project include my client’s headline?",
+      "answer": "By default, the project leaves out headline text. Keep the approved wording in your design brief, including capitalization and line breaks. The [privacy policy](/privacy/) explains what happens to your inputs."
+    },
+    {
+      "question": "What if an older project won’t open?",
+      "answer": "An incompatible project won’t replace your current work. Keep the original unchanged and [send the version and error message to support](/contact/) so the problem can be investigated."
+    },
+    {
+      "question": "Can I sell the font itself?",
+      "answer": "No. The [commercial license terms](/terms/) exclude resale, redistribution and web embedding. Making a printed poster and serving a font file to website visitors involve different rights."
+    },
+    {
+      "question": "What if I need to stop renewing after delivery?",
+      "answer": "You can end renewal without losing previously valid licenses. Review the [cancellation and refund rules](/refunds/) before requesting a payment reversal, which affects the underlying order."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "BuildMyFont",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "name": "BuildMyFont",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "BuildMyFont",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": 0,
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I match lettering from a photo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. If you need an AI font generator that traces an image, this tool won’t reproduce the original lettering. See how BuildMyFont works to decide whether a new design would suit your project."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the project include my client’s headline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "By default, the project leaves out headline text. Keep the approved wording in your design brief, including capitalization and line breaks. The privacy policy explains what happens to your inputs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if an older project won’t open?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An incompatible project won’t replace your current work. Keep the original unchanged and send the version and error message to support so the problem can be investigated."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I sell the font itself?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The commercial license terms exclude resale, redistribution and web embedding. Making a printed poster and serving a font file to website visitors involve different rights."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I need to stop renewing after delivery?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can end renewal without losing previously valid licenses. Review the cancellation and refund rules before requesting a payment reversal, which affects the underlying order."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I start on my phone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Save the test file on your phone and transfer it to your computer for the installation check. Keep the file intact rather than sending a screenshot of the sample."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

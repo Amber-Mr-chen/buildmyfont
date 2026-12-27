@@ -1,0 +1,818 @@
+{
+  "title": "AI Font Generator for Installable Fonts | BuildMyFont",
+  "description": "Describe a style, test two headlines and adjust kerning. Download a personal test TTF before choosing a commercial license.",
+  "brandName": "BuildMyFont",
+  "domain": "buildmyfont.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Free AI Font Generator for Installable Fonts | BuildMyFont",
+    "description": "Looking for a free AI font generator? BuildMyFont uses style rules to make an English TTF. Test two headlines and check spacing before you download.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "AI Font Generator",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "84e24515229401dcc933f0ad14bf9c148f55980c775873ce18acc686a858a1b0",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:73d48918ee36c26ffd32c0ad95f45394946caca1fbf542f615ddd68b13483005",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-27"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "AI Font Generator Pricing | BuildMyFont",
+    "description": "Compare BuildMyFont AI font generator pricing for personal tests and licensed client deliveries. See monthly and annual billing, version limits and refunds.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "84e24515229401dcc933f0ad14bf9c148f55980c775873ce18acc686a858a1b0",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:fdf3311af7de5c31380e71a4652f675b7f9419ca56a82fb7281047e953a8b95b",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-27"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "About BuildMyFont",
+    "description": "See how BuildMyFont turns a style description into a font you can install, how to check the file and who runs the site.",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "About BuildMyFont",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:028260351ba5c0468c805af2f0280e173f5e20cee13e6e990caec16d2bab0876",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-27"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "BuildMyFont Support | Font and Billing Help",
+    "description": "Contact BuildMyFont about font spacing, missing letters, a license, billing or a privacy request. See what to include in your message.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Support",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:e93b52ab67e89c42df124f659b335bef98ef8f431b6c3aa5721ef45d7c9b5c50",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-27"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "BuildMyFont Privacy Policy",
+    "description": "How BuildMyFont uses account and support information, what to leave out of a font preview and how to request access or deletion.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy Policy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:af2e0ee5d19e29ce916b5736fd71456c6b988e874007f2e2dca109dd2bf03dfc",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-27"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "BuildMyFont Terms of Service",
+    "description": "Read the BuildMyFont terms for font generation, commercial use of a particular version and paid subscriptions.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms of Service",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:a45634d30e21c08073bd9ca58b057747db28d1d30b43fcc3024e12cb19c32376",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-27"
+  },
+  {
+    "path": "/refunds/",
+    "contentKey": "refunds",
+    "title": "BuildMyFont Refunds and Cancellation",
+    "description": "How to stop a BuildMyFont subscription from renewing, check a charge and request a refund for a paid font version you didn’t receive.",
+    "index": false,
+    "canonical": "/refunds/",
+    "navLabel": "Refunds and Cancellation",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:b2fc01cad4cc56dbbc42f1fe02f92b648cfd1972867bc9ba96562b2beb8f210f",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-27"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "BuildMyFont Cookie Policy",
+    "description": "Find out how browser cookies affect sign-in and what clearing BuildMyFont site data does to downloaded font files and subscriptions.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "BuildMyFont Cookie Policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:c217692b2f67f4a3877ff22e0871224be3c31153627e88da472a8aef7db13d77",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-27"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "BuildMyFont Refund Request",
+    "description": "What to send BuildMyFont about a duplicate charge, an unexpected renewal or a missing commercial font version. Keep card details out of the message.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "BuildMyFont Refund Request",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:2742cd54d9af2029e29429c9451d791327decbf108a779bc2ca9ed59197e9371",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-27"
+  }
+],
+  "nav": [
+  {
+    "label": "AI Font Generator",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#29d5bf",
+  "surface": "#ffffff",
+  "text": "#092f30",
+  "accent": "#812044",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "iconLanguage": "",
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    ""
+  ],
+  "typeScale": 1.28,
+  "headingWeight": 650,
+  "headingCase": "none",
+  "contentMeasure": 80,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#29d5bf",
+    "surface": "#ffffff",
+    "text": "#092f30",
+    "accent": "#812044",
+    "secondary": "#dcf9f4",
+    "gradient": {
+      "angle": 150,
+      "from": "#34bfb0",
+      "to": "#439f9a"
+    },
+    "font": "'DM Sans', sans-serif",
+    "headingFont": "'Unbounded', sans-serif"
+  },
+  "variantDefaults": {},
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.85,
+      "group": 1.05,
+      "section": 1.12
+    },
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.8,
+      "distance": 0.7
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Will that gap survive a rewrite?",
+    "lede": "Test a letter pair in two headlines and check its spacing in the font file before you install it."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "stack",
+        "variant": "HeroTool",
+        "children": [
+          {
+            "type": "hero",
+            "variant": "紧凑单行"
+          },
+          {
+            "type": "tool",
+            "variant": "双句共享字对以文字范围底色合印，生成前不绘结果",
+            "emphasis": "lead",
+            "capability": "build-font"
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "children": [
+          {
+            "type": "prose",
+            "source": "generator"
+          },
+          {
+            "type": "steps",
+            "source": "example"
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "steps",
+            "source": "proof",
+            "span": 8
+          },
+          {
+            "type": "media",
+            "source": "proof",
+            "span": 4
+          }
+        ]
+      },
+      {
+        "type": "steps",
+        "source": "reuse"
+      },
+      {
+        "type": "faq"
+      },
+      {
+        "type": "actions",
+        "variant": "Closing 回 #generator",
+        "source": "return"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "variant": "HeroTool",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "紧凑单行"
+            },
+            {
+              "type": "tool",
+              "variant": "双句共享字对以文字范围底色合印，生成前不绘结果",
+              "emphasis": "lead",
+              "capability": "build-font"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "prose",
+              "source": "generator"
+            },
+            {
+              "type": "steps",
+              "source": "example"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "steps",
+              "source": "proof",
+              "span": 8
+            },
+            {
+              "type": "media",
+              "source": "proof",
+              "span": 4
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "source": "reuse"
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "Closing 回 #generator",
+          "source": "return"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "variant": "HeroTool",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "紧凑单行"
+            },
+            {
+              "type": "tool",
+              "variant": "双句共享字对以文字范围底色合印，生成前不绘结果",
+              "emphasis": "lead",
+              "capability": "build-font"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "prose",
+              "source": "generator"
+            },
+            {
+              "type": "steps",
+              "source": "example"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "steps",
+              "source": "proof",
+              "span": 8
+            },
+            {
+              "type": "media",
+              "source": "proof",
+              "span": 4
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "source": "reuse"
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "Closing 回 #generator",
+          "source": "return"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "build-font",
+    "title": "AI Font Generator",
+    "jtbd": "Generate an installable English TTF from a style description, preview two headlines, flag missing characters by position, edit pair kerning and reload the versioned file to verify spacing before download.",
+    "inputs": [
+      {
+        "id": "bf-prompt",
+        "kind": "text",
+        "label": "Describe the letter shapes",
+        "required": true,
+        "multiline": true,
+        "typical": {
+          "kind": "text",
+          "profile": "A short English style brief such as Bold, narrow, rounded"
+        }
+      },
+      {
+        "id": "headline-one",
+        "kind": "text",
+        "label": "First headline",
+        "required": true
+      },
+      {
+        "id": "headline-two",
+        "kind": "text",
+        "label": "Second headline",
+        "required": true
+      },
+      {
+        "id": "bf-size",
+        "kind": "select",
+        "label": "Preview size",
+        "options": [
+          {
+            "value": "32",
+            "label": "32 px"
+          },
+          {
+            "value": "48",
+            "label": "48 px"
+          },
+          {
+            "value": "64",
+            "label": "64 px"
+          },
+          {
+            "value": "80",
+            "label": "80 px"
+          },
+          {
+            "value": "96",
+            "label": "96 px"
+          }
+        ]
+      },
+      {
+        "id": "bf-first",
+        "kind": "text",
+        "label": "First character"
+      },
+      {
+        "id": "bf-second",
+        "kind": "text",
+        "label": "Second character"
+      },
+      {
+        "id": "bf-adjust",
+        "kind": "number",
+        "label": "Adjustment (1/1000 em)"
+      }
+    ],
+    "output": {
+      "label": "Font proof",
+      "description": "按四轴规则生成原创闭合轮廓，95个可打印英文字符及缺字符号。两句独立按字符映射检查，缺字显示句号、从一开始含空格的位置及码位。比较 WA、AV、To 和选中字对在24、48、96像素的前后效果。Apply pair 和 Remove pair 写入或移除 GPOS kern 第一字前进量，轮廓或字对改变产生新版本；bf-versions 动态选择实际版号。Reload & verify 用新 Fo"
+    },
+    "acceptance": [
+      {
+        "id": "two-lines",
+        "given": {
+          "bf-prompt": "Bold, narrow, rounded",
+          "headline-one": "WAVE 24",
+          "headline-two": "AVENUE To Go!"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "WAVE 24"
+          },
+          {
+            "kind": "contains",
+            "value": "AVENUE To Go!"
+          }
+        ]
+      },
+      {
+        "id": "accent",
+        "given": {
+          "bf-prompt": "Light, wide, square",
+          "headline-one": "WAVE 24",
+          "headline-two": "AV Toé"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "U+00E9"
+          },
+          {
+            "kind": "contains",
+            "value": "position 6"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Style words, headlines and font files stay in your browser. Commercial licensing uses the version, file fingerprint and order details."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Generate an installable English TTF from a style description, preview two headlines, flag missing characters by position, edit pair kerning and reload the versioned file to verify spacing before download."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"],"reviewPricing":true},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "d0a984690b70c255085f46c7d570ed94372839d0b65bc5ae933a8817741d4d53",
+  "assetPlan": [
+  {
+    "path": "/images/pair-gap.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "Two pairs of slanted strokes with a smaller gap in the second pair.",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "proof",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/entities/new-licensed-versions-per-month.svg",
+    "subject": "New licensed versions per month",
+    "purpose": "",
+    "alt": "New licensed versions per month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "New licensed versions per month",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/commercial-installation-and-typesetting.svg",
+    "subject": "Commercial installation and typesetting",
+    "purpose": "",
+    "alt": "Commercial installation and typesetting",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Commercial installation and typesetting",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/verified-repeat-downloads-of-licensed-versions.svg",
+    "subject": "Verified repeat downloads of licensed versions",
+    "purpose": "",
+    "alt": "Verified repeat downloads of licensed versions",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Verified repeat downloads of licensed versions",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#29D5BF;--text:#092F30;--surface:#FFFFFF;--accent:#812044;--on-accent:#FFFFFF;--surface-alt:#DCF9F4;--line:#497475;--radius:20px}body{background:var(--background);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.6}h1,h2,h3{font-family:Unbounded,sans-serif;letter-spacing:-.035em;text-wrap:balance}p{text-wrap:pretty}.ss-tool{background:var(--surface);border-radius:var(--radius)}.ss-primary{background:var(--accent);color:white;border-radius:8px}.ss-primary:hover{background:#681634}.ss-primary:active{background:#500F28}.ss-secondary,input,textarea,select{background:white;color:var(--text);border:2px solid var(--line);border-radius:8px}:is(.ss-secondary,input,textarea,select):hover{border-color:var(--text);background:var(--surface-alt)}:is(.ss-secondary,input,textarea,select):active{background:#A4EBE0}:is(.ss-secondary,input,textarea,select):disabled{background:#DFEAE9;color:#375354;border-color:#567776}:focus-visible{outline:3px solid var(--text);outline-offset:3px}.ss-primary:is(:disabled,[aria-disabled=true]){background:#E2B5C6;color:var(--text)}mark{background:var(--background);color:var(--text)}a{color:inherit;text-underline-offset:.2em}select,progress,input[type=range]{appearance:none;-webkit-appearance:none}select{padding-inline-end:2.4em}.bf-select{position:relative}.bf-select:after{content:' ';position:absolute;inset-inline-end:1em;inset-block-start:40%;inline-size:.5em;block-size:.5em;transform:rotate(45deg);border:solid currentColor;border-width:0 2px 2px 0;pointer-events:none}progress{background:var(--text);border:2px solid var(--text);border-radius:8px;overflow:hidden}progress::-webkit-progress-bar{background:var(--text)}progress::-webkit-progress-value{background:var(--background)}progress::-moz-progress-bar{background:var(--background)}.proof{background:var(--surface-alt);overflow-wrap:anywhere;border-radius:10px}[data-state=result] .proof,[data-state=success] .proof{animation:bf-proof .18s ease-out both}@keyframes bf-proof{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "build-font"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700&display=swap"],
+  "ogImage": "/images/pair-gap.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Fonts",
+    "links": [
+      {
+        "label": "AI Font Generator",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "BuildMyFont",
+    "links": [
+      {
+        "label": "About BuildMyFont",
+        "href": "/about/"
+      },
+      {
+        "label": "Support",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Policies",
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Service",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refunds and Cancellation",
+        "href": "/refunds/"
+      },
+      {
+        "label": "Refund Request",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "BuildMyFont is independently run by its owner. Keep your local project to reopen a font."
+}

@@ -1,0 +1,56 @@
+{
+  "title": "BuildMyFont Terms of Service",
+  "description": "Read the BuildMyFont terms for font generation, commercial use of a particular version and paid subscriptions.",
+  "h1": "BuildMyFont Terms of Service",
+  "heroText": "These terms apply when you use the [BuildMyFont generator](/) or buy a subscription. You’re responsible for the work you submit and the way you use the resulting font.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "inputs",
+      "title": "Text you provide",
+      "body": "Use only material you have permission to share. If a client restricts where you can enter a draft headline, follow those restrictions when preparing your preview."
+    },
+    {
+      "id": "commercial",
+      "title": "Commercial use",
+      "body": "For commercial use, such as a paid packaging design, use a commercial version covered by [your plan](/pricing/) rather than a free test download. If you’re unsure which version you have, [ask support](/contact/) with the file name and version."
+    },
+    {
+      "id": "rights",
+      "title": "Names and trademarks",
+      "body": "BuildMyFont is independent and is not affiliated with the brands mentioned on this site. A font does not give you rights to a third party’s name or logo."
+    },
+    {
+      "id": "billing",
+      "title": "Subscription charges",
+      "body": "By subscribing, you authorize recurring charges at the price and interval shown at checkout until you cancel. See [refunds and cancellation](/refunds/) for help with a renewal."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "BuildMyFont Terms of Service",
+        "url": "https://site.example/terms/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "BuildMyFont",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Terms of Service",
+            "item": "https://site.example/terms/"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "title": "BuildMyFont Refunds and Cancellation",
+  "description": "How to stop a BuildMyFont subscription from renewing, check a charge and request a refund for a paid font version you didn’t receive.",
+  "h1": "BuildMyFont Refunds and Cancellation",
+  "heroText": "Cancellation stops future renewals. A refund concerns a payment already made, so say if you want both when you write to BuildMyFont.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cancel",
+      "title": "Cancel a subscription",
+      "body": "Before your next billing date, [send a cancellation request](/contact/) with the account email and plan name. Keep the cancellation confirmation with your receipt."
+    },
+    {
+      "id": "delivery",
+      "title": "Missing paid versions",
+      "body": "If BuildMyFont can’t deliver a commercial font version you paid for, you’ll receive a refund for the undelivered purchase. [Prepare a refund request](/refund/) with details of what went wrong."
+    },
+    {
+      "id": "renewal",
+      "title": "Check a renewal",
+      "body": "Compare the plan name and billing period on your receipt with the [monthly and yearly prices](/pricing/). Under the [subscription terms](/terms/), a yearly plan bills once a year even though its allowance for commercial versions resets monthly."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "BuildMyFont Refunds and Cancellation",
+        "url": "https://site.example/refunds/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "BuildMyFont",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Refunds and Cancellation",
+            "item": "https://site.example/refunds/"
+          }
+        ]
+      }
+    ]
+  }
+}
