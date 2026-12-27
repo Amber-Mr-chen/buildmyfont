@@ -1,51 +1,25 @@
 {
-  "title": "BuildMyFont Cookie Policy",
-  "description": "Find out how browser cookies affect sign-in and what clearing BuildMyFont site data does to downloaded font files and subscriptions.",
-  "h1": "BuildMyFont Cookie Policy",
-  "heroText": "Cookies are small pieces of information your browser can keep for a site. They can help BuildMyFont recognize a signed-in session as you move between pages.",
+  "title": "Cookie Policy — BuildMyFont",
+  "description": "Cookie Policy for BuildMyFont: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for BuildMyFont. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "blocking",
-      "title": "If sign-in won’t stick",
-      "body": "If the [font generator](/) asks you to sign in again after checkout, check whether your browser blocks cookies for this site. You can change permissions for BuildMyFont without changing them for every site."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "clear",
-      "title": "Clearing site data",
-      "body": "To remove cookies, find BuildMyFont in your browser’s site data settings and clear its entry. This leaves font files in your Downloads folder intact."
-    },
-    {
-      "id": "records",
-      "title": "Account records",
-      "body": "Clearing browser data doesn’t close your account or [stop subscription renewals](/refunds/). For information held by the site, follow the [privacy request instructions](/privacy/)."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "name": "BuildMyFont Cookie Policy",
-        "url": "https://site.example/cookies/"
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "BuildMyFont",
-            "item": "https://site.example/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Cookie Policy",
-            "item": "https://site.example/cookies/"
-          }
-        ]
-      }
-    ]
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-27"
   }
 }

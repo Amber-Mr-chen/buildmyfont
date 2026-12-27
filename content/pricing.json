@@ -8,34 +8,6 @@
       "label": "Make a test font",
       "href": "/",
       "primary": false
-    },
-    {
-      "label": "Subscribe to Designer monthly",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "designer"
-    },
-    {
-      "label": "Subscribe to Designer yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "designer-year"
-    },
-    {
-      "label": "Subscribe to Pro monthly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro"
-    },
-    {
-      "label": "Subscribe to Pro yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro-year"
     }
   ],
   "sections": [
