@@ -59,7 +59,7 @@ export function Workbench({id,u}:{id:string;u:UiStrings}){
  {(home||desktop)&&field(u.headLabel,home?'headline':'first',text,T)}{desktop&&field(u.secondLabel,'second',second,B)}{logo&&field(u.reviseLabel,'revision',revision,V)}
  </fieldset>
  <PrimaryAction className="ss-button" data-tool-primary="true" data-tool-run={id} aria-disabled={busy||missing||undefined} onClick={()=>run()}>{busy?u.workingInk:missing?image?u.chooseImage:u.styleLabel:u.startInk}</PrimaryAction>
- {home&&!draft&&<button type="button" data-shipsite-sample="" disabled={busy} onClick={()=>run(true)}>{u.sampleType}</button>}
+ {home&&!draft&&<button type="button" data-shipsite-sample="" data-shipsite-example="" disabled={busy} onClick={()=>run(true)}>{u.sampleType}</button>}
  {error&&<p role="alert">{error}</p>}
  <div data-tool-output={id} data-state={state}>{draft&&d&&<>
  <div className="specimen" data-layout={layout}><Proof text={draft.text} d={d}/>{draft.second&&<Proof text={draft.second} d={d}/>}</div>

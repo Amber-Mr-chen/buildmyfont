@@ -8,20 +8,6 @@
       "label": "Preview my headline",
       "href": "/",
       "primary": false
-    },
-    {
-      "label": "Buy one export",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "single"
-    },
-    {
-      "label": "Buy export credits",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "five"
     }
   ],
   "sections": [
