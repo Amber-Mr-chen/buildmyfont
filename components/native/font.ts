@@ -1,4 +1,7 @@
-import {Font} from 'fonteditor-core';
+import * as ot from 'opentype.js';
+import {Font, woff2} from 'fonteditor-core';
+/** The supported English coverage: 26 capitals, 26 lowercase letters, 10 digits, space and six basic punctuation marks. */
+export const coverage = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .,!?'-";
 export const alphabet=Array.from({length:95},(_,i)=>String.fromCharCode(i+32)).join('');
 // Five columns, nine rows. Points encoded as x,y; spaces lift the pen.
 const skeleton:Record<string,string>={};
@@ -56,7 +59,7 @@ export function letter(c:string,d:Design):Letter{
  for(const path of paths)for(const p of path)p.x+=Math.floor(d.spacing/2)-box.x;
  return {paths,advance:box.w+d.spacing};
 }
-export function compile(d:Design,version:number,coverage:string){
+export function compile(d:Design,version:number,coverage:string,format:'ttf'|'otf'|'woff'='ttf'){
  const font=Font.create(),data=font.get(),family=`${d.name.trim().slice(0,36)||'BuildMyFont'} V${version}`;
  Object.assign(data.name,{fontFamily:family,fontSubFamily:'Regular',fullName:family,uniqueSubFamily:family,postScriptName:family.replace(/[^A-Za-z0-9-]/g,''),version:`Version ${version}.000`});
  Object.assign(data.head,{unitsPerEm:1000,created:1704067200000,modified:1704067200000});Object.assign(data.hhea,{ascent:840,descent:-260});
@@ -68,6 +71,25 @@ export function compile(d:Design,version:number,coverage:string){
  });
  const pairs=Object.fromEntries(Object.entries(d.pairs).filter(([p])=>p.length===2&&[...p].every(c=>chars.includes(c))));
  if(Object.keys(pairs).length)Object.assign(data,{GPOS:positioning(pairs,chars)});
- return font.write({type:'ttf',kerning:true,toBuffer:false}) as ArrayBuffer;
+ if(format==='otf'){
+  const glyphs=data.glyf.map((g,i)=>{
+   const path=new ot.Path();
+   for(const contour of g.contours){
+    contour.forEach(({x,y},j)=>j?path.lineTo(x,y):path.moveTo(x,y));path.close();
+   }
+   return new ot.Glyph({name:g.name,unicode:i?chars.charCodeAt(i):undefined,path,advanceWidth:g.advanceWidth});
+  });
+  return new ot.Font({familyName:family,styleName:'Regular',unitsPerEm:1000,ascender:840,descender:-260,glyphs}).toArrayBuffer();
+ }
+ const type=format;
+ return font.write({type,kerning:true,toBuffer:false}) as ArrayBuffer;
+}
+export async function compileAsync(d:Design,version:number,coverage:string,format:'ttf'|'otf'|'woff'|'woff2'='ttf'){
+ if(format==='woff2'){
+  await woff2.init('/woff2.wasm');
+  const ttf=compile(d,version,coverage,'ttf');
+  return new Uint8Array(woff2.encode(ttf)).buffer;
+ }
+ return compile(d,version,coverage,format);
 }
 export function build(style:string[],pairs:Pairs,version:number){return compile({...design('',style),pairs},version,alphabet)}

@@ -68,3 +68,5 @@
 .studio[data-operation=check-font]>label{margin-bottom:18px}
 .studio input[type=file]{box-sizing:border-box;max-width:100%;position:static;transform:none;opacity:1;height:auto;cursor:pointer}
 .studio,.studio fieldset,.studio .pick{min-width:0;max-width:100%;box-sizing:border-box}
+.studio .specimen:is([data-layout=square],[data-layout=portrait]){display:grid;align-content:center;max-width:100%;width:240px;margin-inline:auto;aspect-ratio:1}
+.studio .specimen[data-layout=portrait]{aspect-ratio:3/4}

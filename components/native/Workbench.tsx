@@ -1,6 +1,6 @@
 'use client';
 import {PrimaryAction} from "../Layout";
-import {useState} from 'react';
+import {useEffect,useState} from 'react';
 import {design,describe,letter,type Design} from './font';
 import {trace,normalize,bounds,infer,type Shape,type Outline} from './trace';
 import type {UiStrings} from '../../lib/ui-strings';
@@ -18,19 +18,22 @@ export function Workbench({id,u}:{id:string;u:UiStrings}){
  const image=source!=='style', [file,F]=useState<File>(),[name,N]=useState('Market'),[text,T]=useState('NIGHT MARKET'),[style,P]=useState('bold narrow'),[second,B]=useState('WAVE'),[order,O]=useState(''),[revision,V]=useState('');
  const [draft,D]=useState<Draft>(),[history,H]=useState<Draft[]>([]),[selected,A]=useState<number[]>([]),[focus,G]=useState(''),[error,E]=useState(''),[busy,W]=useState(false),[threshold,Q]=useState(150),[invert,I]=useState(false);
  const missing=image?!file:!style.trim(),d=draft?.d;
+ const [saved,Save]=useState<Draft[]>([]),[notice,Notify]=useState(''),[layout,L]=useState('wide');
+ useEffect(()=>{try{const list=JSON.parse(localStorage.getItem('bmf.designs.1')||'[]');if(Array.isArray(list))Save(list)}catch{Notify(u.saveFail)}},[]);
+ function save(){if(!draft)return;try{const next=[draft,...saved];localStorage.setItem('bmf.designs.1',JSON.stringify(next));Save(next);Notify(`${u.savedText}: ${draft.d.name} ${draft.text}`)}catch{Notify(u.saveFail)}}
  function pick(f?:File){if(!f)return;F(f);if(!image)S('image');E('')}
  function change(next:Draft){if(draft)H([...history.slice(-29),draft]);D(next);A([]);E('')}
  function edit(props:Partial<Design>){if(draft)change({...draft,d:{...draft.d,...props}})}
- async function run(){
+ async function run(sample=false){
  if(busy)return;
- const headline=home||desktop?text:logo?revision:order;
- if(missing||!valid(headline)||desktop&&!valid(second)){E(u.invalidDraft);return}
+ const headline=sample?'NIGHT MARKET':home||desktop?text:logo?revision:order;
+ if(!sample&&missing||!valid(headline)||desktop&&!valid(second)){E(u.invalidDraft);return}
  W(true);E('');try{
  await new Promise(r=>setTimeout(r,40));
- const shapes=image&&file?await trace(file,threshold,invert):[];
- if(image&&!shapes.length)throw Error();
- const desc=describe(image?'':style),model=design(name,desc.matched);
- if(image)Object.assign(model,infer(shapes));
+ const shapes=!sample&&image&&file?await trace(file,threshold,invert):[];
+ if(!sample&&image&&!shapes.length)throw Error();
+ const desc=describe(sample?'bold narrow':image?'':style),model=design(sample?'Market':name,desc.matched);
+ if(!sample&&image)Object.assign(model,infer(shapes));
  for(const c of new Set(headline+(desktop?second:'')))letter(c,model);
  change({d:model,shapes,text:headline,second:desktop?second:'',...desc});G(headline.trim()[0]);
  }catch{E(u.invalidDraft)}finally{W(false)}
@@ -55,10 +58,11 @@ export function Workbench({id,u}:{id:string;u:UiStrings}){
  {field(u.orderLabel,'bmorder',order,O)}<details><summary>{u.moreInk}</summary><label>{u.thresholdLabel} <output>{threshold}</output><input type="range" min="1" max="254" value={threshold} onChange={e=>Q(+e.target.value)}/></label><label><input type="checkbox" checked={invert} onChange={e=>I(e.target.checked)}/>{u.invertInk}</label></details></>:field(u.styleLabel,'bmstyle',style,P)}
  {(home||desktop)&&field(u.headLabel,home?'headline':'first',text,T)}{desktop&&field(u.secondLabel,'second',second,B)}{logo&&field(u.reviseLabel,'revision',revision,V)}
  </fieldset>
- <PrimaryAction className="ss-button" data-tool-primary="true" data-tool-run={id} aria-disabled={busy||missing||undefined} onClick={run}>{busy?u.workingInk:missing?image?u.chooseImage:u.styleLabel:u.startInk}</PrimaryAction>
+ <PrimaryAction className="ss-button" data-tool-primary="true" data-tool-run={id} aria-disabled={busy||missing||undefined} onClick={()=>run()}>{busy?u.workingInk:missing?image?u.chooseImage:u.styleLabel:u.startInk}</PrimaryAction>
+ {home&&!draft&&<button type="button" data-shipsite-sample="" disabled={busy} onClick={()=>run(true)}>{u.sampleType}</button>}
  {error&&<p role="alert">{error}</p>}
  <div data-tool-output={id} data-state={state}>{draft&&d&&<>
- <div className="specimen"><Proof text={draft.text} d={d}/>{draft.second&&<Proof text={draft.second} d={d}/>}</div>
+ <div className="specimen" data-layout={layout}><Proof text={draft.text} d={d}/>{draft.second&&<Proof text={draft.second} d={d}/>}</div>
  <p role="status">{draft.text} {draft.second} {draft.matched.join(', ')} {draft.unknown.length>0&&u.ignoredInk+draft.unknown.join(', ')}</p>
  {draft.shapes.length>0&&<><p>{draft.shapes.length} {u.shapesCount}, {Object.keys(d.originals).length} {u.mappedCount}, {Object.keys(d.locked).length} {u.lockedCount}</p>
  <div className="shapes">{draft.shapes.map((s,i)=><button key={i} data-shape={i} aria-label={`${u.shapeLabel} ${i+1}`} aria-pressed={selected.includes(i)} onClick={()=>A(selected.includes(i)?selected.filter(j=>i!==j):[...selected,i])}><svg width="40" height="50" viewBox={`${s.x} ${s.y} ${s.w} ${s.h}`}><path fill="currentColor" d={pathData(s.paths)}/></svg></button>)}</div>
@@ -68,5 +72,11 @@ export function Workbench({id,u}:{id:string;u:UiStrings}){
  <button onClick={()=>{const locked={...d.locked};if(locked[c])delete locked[c];else locked[c]=letter(c,d);edit({locked})}}>{d.locked[c]?u.unlockLabel:u.lockLabel}</button>
  <button disabled={!!d.locked[c]} onClick={()=>edit({redraw:{...d.redraw,[c]:(d.redraw[c]||0)+1}})}>{u.redrawLabel}</button>
  <button disabled={!history.length} onClick={()=>{D(history.at(-1));H(history.slice(0,-1));A([]);E('')}}>{u.undoLabel}</button>
- </>}</div></div>
+ <label>{u.sceneLabel}<select value={layout} onChange={e=>L(e.target.value)}><option value="wide">{u.wideLabel}</option><option value="square">{u.squareLabel}</option><option value="portrait">{u.portraitLabel}</option></select></label>
+ <button onClick={()=>L('wide')}>{u.resetLabel}</button>
+ <button onClick={save}>{u.saveText}</button>
+ <button onClick={async()=>{try{await navigator.clipboard.writeText(draft.text);Notify(`${u.copiedText}: ${draft.text}`)}catch{Notify(u.copyFail)}}}>{u.copyText}</button>
+ </>}</div>
+ {saved.length>0&&<details><summary>{u.saveList}</summary>{saved.map((v,i)=><button key={i} onClick={()=>{change(v);N(v.d.name);T(v.text);B(v.second);Notify(`${u.restoreText}: ${v.d.name}`)}}>{u.restoreText} {v.d.name}: {v.text}</button>)}</details>}
+ {notice&&<p role="status">{notice}</p>}</div>
 }
