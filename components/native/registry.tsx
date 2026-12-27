@@ -4,7 +4,7 @@ import type { Route, SiteConfig } from "../../lib/site-config";
 
 import type { PageContent } from "../../lib/content";
 
-import { Home } from "./Home";
+import { Studio } from "./Pages";
 import { About } from "./Pages";
 import { FromImage } from "./Pages";
 import { Desktop } from "./Pages";
@@ -31,7 +31,7 @@ export type NativeRouteProps = {
 };
 
 export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
-  "/": Home,
+  "/": Studio,
   "/about/": About,
   "/ai-font-generator-from-image/": FromImage,
   "/ai-font-generator-ttf/": Desktop,
