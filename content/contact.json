@@ -1,0 +1,64 @@
+{
+  "title": "Contact BuildMyFont Support",
+  "description": "Use the BuildMyFont support form to report a font issue, suggest a feature or ask about an export purchase, a refund or your data.",
+  "h1": "Contact BuildMyFont Support",
+  "heroText": "Send a message through this form. Include a reply address where you can receive follow-up questions.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "details",
+      "title": "What to include",
+      "body": "Share only the details needed to look into your request.",
+      "items": [
+        {
+          "title": "Unexpected lettering",
+          "body": "Name the tool, describe the input and give a short example of what you expected versus what appeared. For a [font quality check](/font-quality-checker/), include the flagged position."
+        },
+        {
+          "title": "Feature request",
+          "body": "Describe the lettering task and the step you can’t complete today."
+        },
+        {
+          "title": "Purchase or refund",
+          "body": "Include your receipt reference, purchase date and the [export option](/pricing/) you bought. Leave out card details."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Identify the record or project, its approximate date and what you want done with it."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Requests outside support",
+      "body": "BuildMyFont can’t grant permission to reuse someone else’s logo or settle disputes over font ownership."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ContactPage",
+        "name": "Contact BuildMyFont Support",
+        "url": "https://site.example/contact/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "BuildMyFont",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact",
+            "item": "https://site.example/contact/"
+          }
+        ]
+      }
+    ]
+  }
+}

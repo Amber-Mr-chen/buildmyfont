@@ -1,0 +1,11 @@
+{
+  "available": [
+    "/images/pair-gap.png",
+    "/images/vision-manifest.json",
+    "/images/entities/exports.svg",
+    "/images/entities/cost-per-export.svg",
+    "/images/entities/formats-per-export.svg",
+    "/images/entities/letter-by-letter-reports-per-export.svg"
+  ],
+  "missing": []
+}

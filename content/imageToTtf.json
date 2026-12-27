@@ -1,0 +1,72 @@
+{
+  "title": "Image to TTF Converter for Drawn Alphabets | BuildMyFont",
+  "description": "Turn a sheet of drawn letters into a TrueType font. Use the BuildMyFont image to TTF converter to match each outline to the character you want to type.",
+  "h1": "Image to TTF Converter",
+  "heroText": "The image to TTF converter separates the letters on your alphabet sheet and turns the outlines you assign to characters into a TrueType font. Review the shapes for free before a [paid export](/pricing/).",
+  "ctas": [
+    {
+      "label": "Convert my alphabet",
+      "href": "/image-to-ttf/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "mapping",
+      "title": "Match shapes to keys",
+      "body": "Take a row drawn in the order “O 0 Q”. A round shape alone may not tell you which key it belongs to.",
+      "steps": [
+        {
+          "title": "Check the separation",
+          "body": "Look for clear gaps between neighboring letters. If the tail of Q touches the next drawing, separate them on the sheet before converting."
+        },
+        {
+          "title": "Assign the characters",
+          "body": "Map the first outline to capital O and the second to zero. Keep the empty center inside each ring rather than treating it as a separate character."
+        },
+        {
+          "title": "Reverse the order",
+          "body": "Try typing “Q0O” after export. Reading the row backwards makes it easier to spot a swapped assignment."
+        }
+      ]
+    },
+    {
+      "id": "source",
+      "title": "What’s on your sheet?",
+      "body": "For a few letters that suggest a style rather than a complete set of drawings, use the [AI font generator from image](/ai-font-generator-from-image/). For uneven lines of pen strokes, use [handwriting to font](/handwriting-to-font/)."
+    },
+    {
+      "id": "return",
+      "title": "Use your alphabet sheet",
+      "body": "[Convert my alphabet](/image-to-ttf/)"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "BuildMyFont Image to TTF Converter",
+        "applicationCategory": "DesignApplication",
+        "url": "https://site.example/image-to-ttf/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "BuildMyFont",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Image to TTF",
+            "item": "https://site.example/image-to-ttf/"
+          }
+        ]
+      }
+    ]
+  }
+}

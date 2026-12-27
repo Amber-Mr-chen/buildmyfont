@@ -1,0 +1,72 @@
+{
+  "title": "Create a Font From Logo Lettering | BuildMyFont",
+  "description": "Turn your original wordmark into a font for a new headline. Lock approved letters and review the differences letter by letter with BuildMyFont.",
+  "h1": "Create a Font From Logo Lettering",
+  "heroText": "Give your original wordmark a new line of text. BuildMyFont uses the lettering in your logo to make a font for the revised headline, with a free preview before [paid export](/pricing/).",
+  "ctas": [
+    {
+      "label": "Create my logo font",
+      "href": "/create-font-from-logo/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "locks",
+      "title": "Keep the original letters",
+      "body": "Suppose the logo reads “PINE” and the new headline is “PINE PRESS”. The second word needs only two new shapes.",
+      "steps": [
+        {
+          "title": "Compare the trace",
+          "body": "Lay the traced outlines over the artwork. Check distinctive details like the opening inside P and the length of the middle bar on E."
+        },
+        {
+          "title": "Lock the approved shapes",
+          "body": "Lock P, I, N and E to preserve their outlines when the wording changes. P and E can now do double duty in PRESS."
+        },
+        {
+          "title": "Review the missing letters",
+          "body": "BuildMyFont generates R and S. Compare the top curve of R with P and the thickness of S with the upright stroke of I."
+        }
+      ]
+    },
+    {
+      "id": "differences",
+      "title": "Read the difference report",
+      "body": "Use the per-letter report to tell a shape change from a spacing problem. If the outlines match but two letters touch, [check the headline for collisions](/font-quality-checker/)."
+    },
+    {
+      "id": "return",
+      "title": "Try the next headline",
+      "body": "[Create my logo font](/create-font-from-logo/)"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "BuildMyFont Font From Logo",
+        "applicationCategory": "DesignApplication",
+        "url": "https://site.example/create-font-from-logo/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "BuildMyFont",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Font From Logo",
+            "item": "https://site.example/create-font-from-logo/"
+          }
+        ]
+      }
+    ]
+  }
+}

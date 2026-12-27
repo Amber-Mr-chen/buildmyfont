@@ -1,0 +1,72 @@
+{
+  "title": "Handwriting to Font From a Scan | BuildMyFont",
+  "description": "Make a typeable font from your handwritten letters. Match dots to stems, line up samples and preview your writing before export with BuildMyFont.",
+  "h1": "Handwriting to Font",
+  "heroText": "Turn a scan of your handwriting into a font you can type with. Preview your own letter shapes free before choosing an [export option](/pricing/).",
+  "ctas": [
+    {
+      "label": "Make my handwriting font",
+      "href": "/handwriting-to-font/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "samples",
+      "title": "Line up your samples",
+      "body": "Write “i j n g e r” with space between the letters. This short row gives you dots and low tails to check when BuildMyFont splits the scan.",
+      "steps": [
+        {
+          "title": "Reunite loose marks",
+          "body": "Combine each dot with its stem before assigning the complete shape to i or j. A stray ink spot between the letters belongs to neither."
+        },
+        {
+          "title": "Find the writing line",
+          "body": "Use the feet of n to locate the baseline, the line most letters sit on. Let the tails of j and g hang below it."
+        },
+        {
+          "title": "Map the remaining letters",
+          "body": "Match each sample to the character you wrote. Keep uppercase and lowercase drawings separate so Shift produces the form you expect."
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "title": "Try a repeated letter",
+      "body": "Type “ginger” and compare how the first g leads into i and the second into e. If a pen stroke runs into its neighbor, [check the font’s spacing](/font-quality-checker/) with that word."
+    },
+    {
+      "id": "return",
+      "title": "Start with your scan",
+      "body": "[Make my handwriting font](/handwriting-to-font/)"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "BuildMyFont Handwriting to Font",
+        "applicationCategory": "DesignApplication",
+        "url": "https://site.example/handwriting-to-font/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "BuildMyFont",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Handwriting to Font",
+            "item": "https://site.example/handwriting-to-font/"
+          }
+        ]
+      }
+    ]
+  }
+}

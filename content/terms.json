@@ -1,0 +1,47 @@
+{
+  "title": "BuildMyFont Terms of Service",
+  "description": "Read the terms for using original artwork, buying font exports and checking your font before you publish or share it.",
+  "h1": "Terms of Service",
+  "heroText": "These terms apply when you create, check or export a font with BuildMyFont, an independent site run by its owner. BuildMyFont is not affiliated with the brands shown in reference artwork.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "rights",
+      "title": "Rights to your lettering",
+      "body": "Use your own work or get permission to adapt it. Permission to display a client’s logo may not cover turning its letter outlines into a font or distributing that font to others."
+    },
+    {
+      "id": "purchase",
+      "title": "What you buy",
+      "body": "The [export options](/pricing/) are one-time purchases, not subscriptions. Paying for a file does not grant rights to third-party artwork or trademarks."
+    },
+    {
+      "id": "review",
+      "title": "Before you publish",
+      "body": "Test the exported font in the app or browser where you plan to use it. Check the weight and spacing at the final size, and use the [font quality checker](/font-quality-checker/) to look for missing characters in your copy."
+    },
+    {
+      "id": "delivery",
+      "title": "Problems with delivery",
+      "body": "If your purchase does not produce the promised files, see the [refund policy](/refunds/) for your options."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "BuildMyFont",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Terms of Service",
+        "item": "https://site.example/terms/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "title": "AI Font Generator From Image | BuildMyFont",
+  "description": "Trace your own lettering from a PNG or JPG. Compare the outlines with your drawing and try new words in a free font preview.",
+  "h1": "AI Font Generator From Image",
+  "heroText": "Turn a PNG or JPG of your own lettering into editable type. Preview a new phrase free without an account before you decide whether to [buy a font export](/pricing/).",
+  "ctas": [
+    {
+      "label": "Trace my lettering",
+      "href": "/ai-font-generator-from-image/#top",
+      "primary": true
+    },
+    {
+      "label": "See sample preparation tips",
+      "href": "/ai-font-generator-from-image/#sample",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "overlay",
+      "title": "Compare the traced outlines",
+      "body": "The overlay puts each outline over the original image. A trace can smooth rough pixels, so check the parts that give the lettering its character before accepting it.",
+      "steps": [
+        {
+          "title": "Check inside and out",
+          "body": "On a capital B, follow the outer edge first, then look for both openings. If either has filled in, try a sharper crop with more contrast between ink and paper."
+        },
+        {
+          "title": "Match the character",
+          "body": "Assign each drawing to the key that should produce it. A round shape could mean a capital O or the number zero; use the source word to decide."
+        },
+        {
+          "title": "Lock the approved shape",
+          "body": "The lock preserves the outline you confirmed. Try a word with a repeated letter, such as BOOK, to see how that choice looks side by side."
+        }
+      ]
+    },
+    {
+      "id": "sample",
+      "title": "Prepare a cleaner sample",
+      "body": "Start with a straight view of the lettering on a plain background. Leave a margin around the tallest and lowest strokes.",
+      "items": [
+        {
+          "title": "Touching letters",
+          "body": "Separate joined shapes where one stroke ends and the next begins. For an intentional connection in a brand name, [work from the original logo](/create-font-from-logo/) to review differences letter by letter."
+        },
+        {
+          "title": "Loose marks",
+          "body": "Keep the dot with its lowercase i. For a whole page of uneven writing, [align a handwriting scan](/handwriting-to-font/) so the letters sit on a common line."
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "title": "Use your own drawing",
+      "body": "[Trace my lettering now](/ai-font-generator-from-image/#top)"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "BuildMyFont AI Font Generator From Image",
+        "operatingSystem": "Web browser",
+        "applicationCategory": "DesignApplication"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "BuildMyFont",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Font From Image",
+            "item": "https://site.example/ai-font-generator-from-image/"
+          }
+        ]
+      }
+    ]
+  }
+}

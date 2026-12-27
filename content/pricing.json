@@ -1,0 +1,204 @@
+{
+  "title": "AI Font Generator Pricing | BuildMyFont",
+  "description": "Compare BuildMyFont AI font generator pricing for a single client handoff or several revisions. Preview free and pay once for the exports you need.",
+  "h1": "AI Font Generator Pricing",
+  "heroText": "BuildMyFont AI font generator pricing is for designers preparing a final client handoff or planning several revisions across projects.",
+  "ctas": [
+    {
+      "label": "Preview my headline",
+      "href": "/",
+      "primary": false
+    },
+    {
+      "label": "Buy one export",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "single"
+    },
+    {
+      "label": "Buy export credits",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "five"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Choose your export",
+      "body": "Sign in to export once your headline passes the font checks. Return to your project after payment to download the files.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. Lock letters, fix spacing and save your project locally without signing in. Work on one project or [check one font](/font-quality-checker/) at a time."
+        },
+        {
+          "title": "One Font Export",
+          "body": "$4.99 once. Recommended for a single delivery. Give your client a font they can type with on desktop and web."
+        },
+        {
+          "title": "5 Export Credits",
+          "body": "$19 once. Deliver revisions across projects, one version at a time. Credits never expire. The pack costs less than buying separately from the fourth export onward."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Compare export costs",
+      "body": "All plans support 69 characters; paid files include only confirmed characters.",
+      "table": {
+        "caption": "What you get per purchase",
+        "columns": [
+          "Included",
+          "Free",
+          "One Font Export",
+          "5 Export Credits"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Exports",
+              "0",
+              "1",
+              "5"
+            ]
+          },
+          {
+            "cells": [
+              "Cost per export",
+              "Not applicable",
+              "$4.99",
+              "$3.80"
+            ]
+          },
+          {
+            "cells": [
+              "Formats per export",
+              "None",
+              "3: TTF, OTF, WOFF2",
+              "3: TTF, OTF, WOFF2"
+            ]
+          },
+          {
+            "cells": [
+              "Letter-by-letter reports per export",
+              "None",
+              "1",
+              "1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Cards via Waffo. Apple Pay and Google Pay where available."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Will I need to cancel a subscription?",
+      "answer": "No. Neither purchase renews. Checkout shows any tax before you pay."
+    },
+    {
+      "question": "Do I pay again for a lost download?",
+      "answer": "No. Re-export the unchanged version free from your saved project. A newly approved version uses a separate export."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Request a refund within 14 days for an unused purchase or a proportional refund for unused credits in a partially used pack. See the [refund policy](/refunds/) for details."
+    },
+    {
+      "question": "What if my export fails?",
+      "answer": "[Contact support](/contact/) with your order reference, project version and the error you saw. We’ll restore the credit or deliver the files again. If we can’t deliver, we’ll refund you."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "BuildMyFont",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web browser",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": 0,
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "One Font Export",
+            "price": 4.99,
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "5 Export Credits",
+            "price": 19,
+            "priceCurrency": "USD"
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "BuildMyFont",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Will I need to cancel a subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Neither purchase renews. Checkout shows any tax before you pay."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I pay again for a lost download?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Re-export the unchanged version free from your saved project. A newly approved version uses a separate export."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Request a refund within 14 days for an unused purchase or a proportional refund for unused credits in a partially used pack. See the refund policy for details."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if my export fails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Contact support with your order reference, project version and the error you saw. We’ll restore the credit or deliver the files again. If we can’t deliver, we’ll refund you."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

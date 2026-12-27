@@ -1,0 +1,51 @@
+{
+  "title": "BuildMyFont Refund Request | What to Send",
+  "description": "Prepare a BuildMyFont refund request with your order reference and a short description of the charge, credit or font file problem.",
+  "h1": "Request a Refund",
+  "heroText": "Send your refund request through the [BuildMyFont contact form](/contact/). For the conditions that apply to your purchase, read the [refund policy](/refunds/).",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "order",
+      "title": "Identify your purchase",
+      "body": "Include the order reference, purchase date and amount from your receipt. Leave out full card numbers, security codes and passwords."
+    },
+    {
+      "id": "issue",
+      "title": "Describe what went wrong",
+      "body": "Choose the details that match your issue so the owner can trace it without asking for the original artwork.",
+      "items": [
+        {
+          "title": "Billing",
+          "body": "State what you expected to pay and what appeared on your statement."
+        },
+        {
+          "title": "Export credits",
+          "body": "Say how many credits you expected and whether the balance changed after an export attempt."
+        },
+        {
+          "title": "Font file",
+          "body": "Name the format and the app or browser you used. For example, if a TTF failed to install, quote the error message and name your operating system."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "BuildMyFont",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Request a Refund",
+        "item": "https://site.example/refund/"
+      }
+    ]
+  }
+}

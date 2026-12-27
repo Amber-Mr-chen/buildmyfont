@@ -1,0 +1,78 @@
+{
+  "title": "AI Font Generator: TTF for Desktop Use | BuildMyFont",
+  "description": "Describe a style and preview an English TTF for free. Compare two headlines, refine letter spacing and check the file before a paid export with BuildMyFont.",
+  "h1": "AI Font Generator for TTF",
+  "heroText": "Describe a style like “narrow capitals with rounded corners” to generate an English TrueType font (TTF) for desktop use. Preview it free without signing up and see [export prices](/pricing/) before downloading.",
+  "ctas": [
+    {
+      "label": "Generate my font",
+      "href": "/ai-font-generator-ttf/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "headlines",
+      "title": "Compare two headlines",
+      "body": "Try “WAVE” alongside “WAVE 2”. If the numeral is missing, the preview flags its position in the second line.",
+      "items": [
+        {
+          "title": "Look at AV",
+          "body": "If the diagonals leave a hole in the word, adjust kerning, the space between that particular pair, rather than tightening every letter."
+        },
+        {
+          "title": "Check the saved spacing",
+          "body": "BuildMyFont reloads the current file version before download so you can compare the edited pair with the preview."
+        }
+      ]
+    },
+    {
+      "id": "installation",
+      "title": "Try the installed font",
+      "body": "Use a fresh document to test the export in the app where you’ll set the headline.",
+      "steps": [
+        {
+          "title": "Install the download",
+          "body": "Open the exported file in your desktop font viewer and install it. Reopen your design app if the new family isn’t listed."
+        },
+        {
+          "title": "Type the revised line",
+          "body": "Choose the new family and type the headline with the app’s default spacing. If a character looks out of place, [check the exported font](/font-quality-checker/) against the same line."
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "title": "Start with your style",
+      "body": "[Generate my font](/ai-font-generator-ttf/)"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "BuildMyFont TTF Generator",
+        "applicationCategory": "DesignApplication",
+        "url": "https://site.example/ai-font-generator-ttf/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "BuildMyFont",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "TTF Generator",
+            "item": "https://site.example/ai-font-generator-ttf/"
+          }
+        ]
+      }
+    ]
+  }
+}

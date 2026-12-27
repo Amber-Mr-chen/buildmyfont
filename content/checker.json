@@ -1,0 +1,68 @@
+{
+  "title": "Font Quality Checker for TTF, OTF and WOFF2 | BuildMyFont",
+  "description": "Check a font file against your exact text. The BuildMyFont font quality checker points to missing characters and spacing collisions in the line.",
+  "h1": "Font Quality Checker",
+  "heroText": "The font quality checker reads a TTF, OTF or WOFF2 file and tests the exact text you plan to publish. Include punctuation as it appears in the final copy.",
+  "ctas": [
+    {
+      "label": "Check my font",
+      "href": "/font-quality-checker/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostics",
+      "title": "Read the flagged positions",
+      "body": "For a line like “AVENUE’S”, each warning points to the part of the text that needs attention.",
+      "items": [
+        {
+          "title": "Missing character",
+          "body": "A flag at the curved apostrophe means the font lacks that character. A straight apostrophe has a different character code, even if the marks look similar."
+        },
+        {
+          "title": "Spacing collision",
+          "body": "A flag at AV means the shapes overlap. Inspect the diagonal strokes at the intended display size to decide whether the contact suits the design."
+        }
+      ]
+    },
+    {
+      "id": "retest",
+      "title": "After a correction",
+      "body": "A clean line says nothing about character coverage outside that sample. For a BuildMyFont project, [revise the letters](/) or [adjust TTF pair spacing](/ai-font-generator-ttf/), then test the new file with the next line of copy too."
+    },
+    {
+      "id": "return",
+      "title": "Test your final copy",
+      "body": "[Check my font](/font-quality-checker/)"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "BuildMyFont Font Quality Checker",
+        "applicationCategory": "DesignApplication",
+        "url": "https://site.example/font-quality-checker/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "BuildMyFont",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Font Quality Checker",
+            "item": "https://site.example/font-quality-checker/"
+          }
+        ]
+      }
+    ]
+  }
+}

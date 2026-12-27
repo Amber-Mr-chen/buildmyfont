@@ -1,0 +1,42 @@
+{
+  "title": "BuildMyFont Cookie Policy",
+  "description": "Understand browser cookies, how blocking them can affect sign-in and what clearing site data does to your BuildMyFont records.",
+  "h1": "Cookie Policy",
+  "heroText": "Cookies are small records your browser keeps for a website. You can inspect the ones stored for BuildMyFont in your browser’s site data settings.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "session",
+      "title": "Sign-in and checkout",
+      "body": "A session cookie lets a site recognize you as you move between pages. Blocking it can interrupt sign-in or checkout, especially when you return from a payment page."
+    },
+    {
+      "id": "measurement",
+      "title": "Usage statistics",
+      "body": "Analytics cookies can help distinguish a return visit from a first visit. Where consent is required, optional measurement depends on your permission."
+    },
+    {
+      "id": "clear",
+      "title": "Clearing site data",
+      "body": "Removing cookies from this browser does not erase an order or a support message. See the [privacy policy](/privacy/) for records held by the site or [send a deletion request](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "BuildMyFont",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cookie Policy",
+        "item": "https://site.example/cookies/"
+      }
+    ]
+  }
+}

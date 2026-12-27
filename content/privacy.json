@@ -1,0 +1,47 @@
+{
+  "title": "BuildMyFont Privacy Policy",
+  "description": "How BuildMyFont uses lettering samples, preview text, order details and support messages, and how to request access or deletion.",
+  "h1": "Privacy Policy",
+  "heroText": "BuildMyFont uses your style description, reference image or logo to shape the letters in your font preview. The text you enter tells the tool which characters you need.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "samples",
+      "title": "Before sharing a sample",
+      "body": "Crop handwriting scans to exclude signatures, addresses and private notes, and use substitute words for confidential client copy. Check the [terms of service](/terms/) before submitting someone else’s artwork."
+    },
+    {
+      "id": "records",
+      "title": "Orders and support messages",
+      "body": "BuildMyFont uses order details to check which exports you paid for. The site stores messages sent through the contact form so the owner can review your request and reply."
+    },
+    {
+      "id": "requests",
+      "title": "Access, corrections and deletion",
+      "body": "Use the [contact form](/contact/) to ask what information BuildMyFont holds about you or to request a correction or deletion. Identify the order or message by date and describe what you want changed."
+    },
+    {
+      "id": "browser",
+      "title": "Data on your device",
+      "body": "For information about records kept by your browser, see the [cookie policy](/cookies/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "BuildMyFont",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Privacy Policy",
+        "item": "https://site.example/privacy/"
+      }
+    ]
+  }
+}

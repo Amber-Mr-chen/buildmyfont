@@ -1,0 +1,16 @@
+{
+  "name": "BuildMyFont",
+  "short_name": "BuildMyFont",
+  "description": "Start with a description, image or original logo. Lock letters, test new words for free and buy a checked TTF, OTF and WOFF2 export.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#53e6bb",
+  "theme_color": "#53e6bb",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

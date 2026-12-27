@@ -1,0 +1,218 @@
+{
+  "title": "AI Font Generator with Free Editable Previews | BuildMyFont",
+  "description": "Try the BuildMyFont AI font generator free. Start with a description, image or logo, lock your letters and test new words before paying for font files.",
+  "h1": "AI Font Generator",
+  "heroText": "Use the BuildMyFont AI font generator to turn a style description, reference image or original logo into editable letters for an English headline. Preview real type free without signing in. You pay only to export font files.",
+  "ctas": [
+    {
+      "label": "Generate my font",
+      "href": "/#top",
+      "primary": true
+    },
+    {
+      "label": "See a headline revision",
+      "href": "/#example",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "workbench",
+      "title": "Describe the letter shapes",
+      "body": "Keep the words you want to print separate from the instructions for drawing them. For a condensed poster title, try NIGHT MARKET as the text and bold narrow as the style.",
+      "items": [
+        {
+          "title": "Weight",
+          "body": "Bold thickens the strokes. Look inside the R and A as you increase the weight: the small openings should still show daylight at the size you intend to print."
+        },
+        {
+          "title": "Width",
+          "body": "Narrow pulls the sides of each letter closer together. Try it on the M first, where the diagonal strokes have to fit between two uprights."
+        },
+        {
+          "title": "Slant",
+          "body": "Italic leans the letters forward. Check the tip of the T against the edge of your layout before deciding how far it should lean."
+        },
+        {
+          "title": "Unsupported descriptions",
+          "body": "BuildMyFont shows which style words it understands and which it skipped. Translate a mood like urgent into visible features, or [start from a lettering sample](/ai-font-generator-from-image/) for a particular look."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "From MOON to MOON WALK",
+      "body": "Suppose a client approves your hand-drawn MOON lettering and adds WALK to the event name. The revised line gives you a practical test: can the new capitals sit beside the old ones without changing the approved artwork?",
+      "steps": [
+        {
+          "title": "Choose the originals",
+          "body": "Compare the outlines of M, O and N against the drawing. If the two round letters differ slightly, pick the O you want to repeat whenever someone types that character. Lock the approved shapes, called glyphs, before extending the title."
+        },
+        {
+          "title": "Read the revised line",
+          "body": "Type MOON WALK. The first four positions reuse approved letters. W, A, L and K need new drawings. BuildMyFont uses the proportions, stroke thickness, slant and stroke endings of your examples to shape the additions."
+        },
+        {
+          "title": "Judge the diagonals",
+          "body": "Compare the bottom points of W with the middle of M. A pointed join next to a blunt one can make the letters look unrelated. Redraw just the W if needed, or undo the edit to compare it with the first attempt."
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "title": "Find awkward gaps",
+      "body": "Read the headline as a whole before zooming in on individual pairs. A line that looks too loose throughout needs a different spacing change from a line with one distracting hole.",
+      "items": [
+        {
+          "title": "Across the line",
+          "body": "Compare a run of straight letters like HHH with a round run like OOO. Adjust overall spacing until both groups read as words rather than a row of separate symbols."
+        },
+        {
+          "title": "Between two letters",
+          "body": "In WATER, the sloping edges of W and A leave a wedge of white. Kerning means moving a specific pair closer together or farther apart without changing every gap in the word."
+        },
+        {
+          "title": "After a repair",
+          "body": "Review any flagged collisions after automatic spacing repairs. Pay particular attention to the top of a capital T over a lowercase letter, where a small overlap in horizontal space can look natural."
+        },
+        {
+          "title": "At reading size",
+          "body": "Compare a large poster heading with a small web heading. Look away briefly, then read each at a glance. Note where you pause or accidentally split one word into two."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Check character coverage",
+      "body": "BuildMyFont supports 69 characters. Your font includes only the ones you confirm, so test the exact wording of the final headline before you approve a version.",
+      "items": [
+        {
+          "title": "Letters and numbers",
+          "body": "Uppercase and lowercase English letters count separately. A capital B cannot stand in for a lowercase b. Include digits from 0 through 9 as needed for dates or edition numbers."
+        },
+        {
+          "title": "Spaces and punctuation",
+          "body": "The supported set includes a space, period, comma, exclamation point, question mark, straight apostrophe and hyphen. Watch for a text editor changing a straight apostrophe to a curly one."
+        },
+        {
+          "title": "Unresolved positions",
+          "body": "An unsupported character stops export at the affected text. For a name with an accent, keep the correct spelling and choose a font that covers it rather than dropping the accent."
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "Choose the right file",
+      "body": "Each [paid export](/pricing/) packages the approved version with a letter-by-letter report. BuildMyFont reads the generated files back to check their contents against the preview; your own application is the final place to test them.",
+      "items": [
+        {
+          "title": "Desktop layouts",
+          "body": "Use TTF or OTF for a desktop design. Open a fresh document after installation and type a different phrase so you can tell editable text from artwork pasted into the layout."
+        },
+        {
+          "title": "Web headings",
+          "body": "Use WOFF2 for the site. The [MDN guide to web fonts](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face) explains how a page can load a custom font from a file."
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "title": "Try your own headline",
+      "body": "[Generate a font now](/#top)"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I come back to a client project later?",
+      "answer": "Yes. Save the editable project locally and keep a copy with the client’s artwork. You can reopen it when the wording changes instead of rebuilding the design from a finished layout."
+    },
+    {
+      "question": "Does my draft leave my device?",
+      "answer": "The font work runs in your browser. Your drawings and text stay on your device. Keep a backup before clearing browser data or moving to another computer."
+    },
+    {
+      "question": "Can I use a logo for commercial work?",
+      "answer": "Use artwork you own or have permission to adapt into a font for that project. Permission to display a logo may not cover making a typeface or giving the files to a client. An export does not grant exclusive rights."
+    },
+    {
+      "question": "Why does a word look different on my live site?",
+      "answer": "A browser may substitute another font for part of the word. Inspect the rendered fonts for the affected text, then [check the font file against your copy](/font-quality-checker/) to see which positions need attention."
+    },
+    {
+      "question": "Will a short sample define the whole alphabet?",
+      "answer": "No. A sample made entirely of straight strokes gives little guidance for curves. If your title needs an S, include a curved example from the same design so you can judge how the bends should look."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "BuildMyFont",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "name": "BuildMyFont",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "BuildMyFont",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "name": "Free",
+          "price": 0,
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I come back to a client project later?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Save the editable project locally and keep a copy with the client’s artwork. You can reopen it when the wording changes instead of rebuilding the design from a finished layout."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does my draft leave my device?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The font work runs in your browser. Your drawings and text stay on your device. Keep a backup before clearing browser data or moving to another computer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use a logo for commercial work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use artwork you own or have permission to adapt into a font for that project. Permission to display a logo may not cover making a typeface or giving the files to a client. An export does not grant exclusive rights."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does a word look different on my live site?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A browser may substitute another font for part of the word. Inspect the rendered fonts for the affected text, then check the font file against your copy to see which positions need attention."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will a short sample define the whole alphabet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A sample made entirely of straight strokes gives little guidance for curves. If your title needs an S, include a curved example from the same design so you can judge how the bends should look."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

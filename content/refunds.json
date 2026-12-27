@@ -1,0 +1,42 @@
+{
+  "title": "BuildMyFont Refunds | Export Refund Policy",
+  "description": "Read how BuildMyFont handles an undelivered font export, missing credits or a duplicate charge and where to request a refund.",
+  "h1": "Refund Policy",
+  "heroText": "This policy covers both [one-time purchase options](/pricing/): One Font Export and 5 Export Credits. To [request a refund](/refund/), start with your receipt.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "fulfilment",
+      "title": "Missing files or credits",
+      "body": "If you paid but did not receive the export or credits you bought, BuildMyFont will deliver what you paid for or refund the affected purchase."
+    },
+    {
+      "id": "charges",
+      "title": "Duplicate charges",
+      "body": "If you see two charges for the same order, include both transaction references in your request. You can [contact support](/contact/) even if you cannot locate the second reference."
+    },
+    {
+      "id": "rights",
+      "title": "Your consumer rights",
+      "body": "Neither this policy nor the [terms of service](/terms/) limit any rights you have under applicable consumer law."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "BuildMyFont",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Refund Policy",
+        "item": "https://site.example/refunds/"
+      }
+    ]
+  }
+}
