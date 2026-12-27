@@ -11,33 +11,63 @@ map(':;<=>?@','2222 2525|2222 2517|410345|0242 0444|014305|01103041422324 2626|3
 map('[\\]^_`','30202636|0046|10202616|022042|0646|1021');map('{|}~','30212213242536|2026|10212233242516|0413243342');
 export type Pairs=Record<string,number>;
 // OpenType PairPos format 1, DFLT script, xAdvance on the first glyph.
-function positioning(pairs:Pairs){
+function positioning(pairs:Pairs,chars:string){
  const groups=new Map<number,number[]>();
  for(const pair of Object.keys(pairs).sort()){
-  const id=pair.charCodeAt(0)-31;groups.set(id,[...(groups.get(id)||[]),pair.charCodeAt(1)-31,pairs[pair]])
+  const id=chars.indexOf(pair[0]);groups.set(id,[...(groups.get(id)||[]),chars.indexOf(pair[1]),pairs[pair]])
  }
  const n=groups.size, sets:number[]=[],offsets:number[]=[];
  for(const set of groups.values()){offsets.push(10+2*n+2*sets.length);sets.push(set.length/2,...set)}
  const words=[1,0,10,30,44,1,0x4446,0x4c54,8,4,0,0,65535,1,0,1,0x6b65,0x726e,8,0,1,0,1,4,2,0,1,8,1,10+2*n+sets.length*2,4,0,n,...offsets,...sets,1,n,...groups.keys()];
  return words.flatMap(x=>[(x>>8)&255,x&255]);
 }
-export function build(style:string[],pairs:Pairs,version:number){
- const font=Font.create(),data=font.get(),family=`BuildMyFont V${version}`;
- Object.assign(data.name,{fontFamily:family,fontSubFamily:'Regular',fullName:family,uniqueSubFamily:family,postScriptName:`BuildMyFont-V${version}`,version:`Version ${version}.000`});
- Object.assign(data.head,{unitsPerEm:1000,created:1704067200000,modified:1704067200000});Object.assign(data.hhea,{ascent:800,descent:-200});
- const step=style.includes('wide')?138:83, radius=style.includes('bold')?55:30, tilt=style.includes('italic')?.18:0;
- data.glyf=[...'\0'+alphabet].map((c,index)=>{
- const paths=(index?skeleton[c]:'0006464000').split(' ').filter(Boolean);
- const points=paths.map(path=>Array.from({length:path.length/2},(_,i)=>{const y=660-100*Number(path[2*i+1]);return [step*Number(path[2*i])+tilt*y,y]}));
- const xs=points.flat().map(p=>p[0]),left=Math.min(...xs),advanceWidth=paths.length?Math.ceil(Math.max(...xs)-left)+2*radius+90:300;
- const contours=points.flatMap(path=>path.slice(1).map(([x,y],i)=>{
- const [a,b]=path[i],angle=Math.atan2(y-b,x-a),steps=style.includes('rounded')?8:1;
+import {union,bounds,type Outline} from './trace';
+export type Settings={width:number;weight:number;slant:number;spacing:number;rounded:boolean};
+export type Letter={paths:Outline;advance:number};
+export type Design=Settings & {name:string;originals:Record<string,Outline>;locked:Record<string,Letter>;redraw:Pairs;baseline:Pairs;pairs:Pairs};
+export function describe(prompt:string){
+ const words=prompt.toLowerCase().match(/[\p{L}0-9]+/gu)||[];
+ const axes=[['light','bold'],['narrow','wide'],['upright','italic'],['square','rounded']];
+ const matched=axes.map(axis=>words.filter(w=>axis.includes(w)).at(-1)).filter(Boolean) as string[];
+ return {matched,unknown:words.filter(w=>!axes.flat().includes(w))};
+}
+export function design(name:string,style:string[]):Design{
+ return {name,weight:style.includes('light')?26:style.includes('bold')?56:41,width:style.includes('wide')?138:style.includes('narrow')?82:108,slant:style.includes('italic')?18:0,rounded:!style.includes('square'),spacing:90,originals:{},locked:{},redraw:{},baseline:{},pairs:{}};
+}
+function stroke(c:string,d:Design){
+ const variant=(d.redraw[c]||0)%4,step=d.width*[1,.88,1.12,.96][variant],radius=d.weight;
+ const paths=(c==='\0'?'0006464000':skeleton[c]).split(' ').filter(Boolean);
+ const points=paths.map(path=>Array.from({length:path.length/2},(_,i)=>{
+ const row=Number(path[2*i+1]);const y=660-100*row+(row===3?[0,50,-45,25][variant]:0);return [step*Number(path[2*i]),y]}));
+ return points.flatMap(path=>path.slice(1).map(([x,y],i)=>{
+ const [a,b]=path[i],angle=Math.atan2(y-b,x-a),steps=(variant===3?!d.rounded:d.rounded)?8:1;
  return [0,1].flatMap(end=>Array.from({length:steps+1},(_,j)=>{
  const theta=angle+Math.PI*(.5-end-j/steps),r=steps===1?radius*Math.SQRT2:radius,t=steps===1?angle+Math.PI*(.25-end-j*.5):theta;
- return {x:Math.round((end?a:x)-left+radius+45+r*Math.cos(t)),y:Math.round((end?b:y)+r*Math.sin(t)),onCurve:true};
+ return {x:Math.round((end?a:x)+r*Math.cos(t)),y:Math.round((end?b:y)+r*Math.sin(t)),onCurve:true};
  }))}));
- return {name:index?'uni'+(31+index).toString(16).padStart(4,'0'):'.notdef',unicode:index?[31+index]:[],advanceWidth,leftSideBearing:45,contours,xMin:45,xMax:advanceWidth-45,yMin:-195,yMax:715};
- });
- if(Object.keys(pairs).length)Object.assign(data,{GPOS:positioning(pairs)});
- return font.write({type:'ttf',kerning:true,toBuffer:false});
 }
+export function letter(c:string,d:Design):Letter{
+ if(c===' ')return {paths:[],advance:220+d.spacing};
+ if(d.locked[c])return d.locked[c];
+ const original=d.originals[c]&&!d.redraw[c];
+ const raw=original?d.originals[c]:stroke(c,d);
+ const paths=union(raw.map(path=>path.map(p=>({...p,x:Math.round(p.x+p.y*d.slant/100),y:p.y+(d.baseline[c]||0)}))));
+ const box=bounds(paths);if(!(box.h>0&&box.w>0))throw Error(c);
+ for(const path of paths)for(const p of path)p.x+=Math.floor(d.spacing/2)-box.x;
+ return {paths,advance:box.w+d.spacing};
+}
+export function compile(d:Design,version:number,coverage:string){
+ const font=Font.create(),data=font.get(),family=`${d.name.trim().slice(0,36)||'BuildMyFont'} V${version}`;
+ Object.assign(data.name,{fontFamily:family,fontSubFamily:'Regular',fullName:family,uniqueSubFamily:family,postScriptName:family.replace(/[^A-Za-z0-9-]/g,''),version:`Version ${version}.000`});
+ Object.assign(data.head,{unitsPerEm:1000,created:1704067200000,modified:1704067200000});Object.assign(data.hhea,{ascent:840,descent:-260});
+ const chars='\0 '+[...alphabet.slice(1)].filter(c=>coverage.includes(c)).join('');
+ data.glyf=[...chars].map((c,index)=>{
+ const {paths:contours,advance:advanceWidth}=letter(c,d),b=bounds(contours);
+ const [xMin,xMax,yMin,yMax]=contours.length?[b.x,b.x+b.w,b.y,b.y+b.h]:[0,0,0,0];
+ return {name:index?'uni'+c.charCodeAt(0).toString(16).padStart(4,'0'):'.notdef',unicode:index?[c.charCodeAt(0)]:[],advanceWidth,leftSideBearing:xMin,contours,xMin,xMax,yMin,yMax};
+ });
+ const pairs=Object.fromEntries(Object.entries(d.pairs).filter(([p])=>p.length===2&&[...p].every(c=>chars.includes(c))));
+ if(Object.keys(pairs).length)Object.assign(data,{GPOS:positioning(pairs,chars)});
+ return font.write({type:'ttf',kerning:true,toBuffer:false}) as ArrayBuffer;
+}
+export function build(style:string[],pairs:Pairs,version:number){return compile({...design('',style),pairs},version,alphabet)}

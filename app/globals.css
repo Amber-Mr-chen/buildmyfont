@@ -43,3 +43,28 @@
   --radius-panel: var(--radius);
   --radius-control: var(--radius-control);
 }
+/* Outline editor and font inspection */
+.studio{background:var(--surface,#eef2f0);color:var(--text,#171d1a);border-radius:var(--radius,16px);padding:clamp(16px,3vw,40px);text-align:left;overflow-wrap:anywhere}
+.studio :is(.inputs,.axes){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0 0 18px;min-width:0}
+.studio label{display:block;min-width:0;font-weight:600}
+.studio :is(input:not([type=checkbox]),select){display:block;width:100%;min-width:0;min-height:46px;margin-top:6px;font-size:16px;accent-color:var(--accent,#095344)}
+.studio :is(input:not([type=range],[type=checkbox]),select){padding:10px;border:2px solid #68716d;border-radius:8px;background:white;color:#16221f}
+.studio :is(input,select):hover{outline:2px solid #28654e}
+.studio button:not(.ss-button),.studio input::file-selector-button{background:#fff;color:#18372e;border:2px solid #56655f;border-radius:8px;padding:8px 14px;min-height:44px;margin:4px 6px 4px 0;cursor:pointer}
+.studio button:not(.ss-button):is(:hover,[aria-pressed=true]),.studio input:hover::file-selector-button{background:#174638;color:white}
+.studio button:active{transform:translateY(2px);filter:brightness(.8)}
+.studio button:disabled{opacity:.56;cursor:not-allowed}
+.studio .ss-button{width:100%;min-height:54px}
+.studio .ss-button[aria-disabled=true]{opacity:.72}
+.studio .pick{grid-column:1/-1;border:2px dashed #52645c;border-radius:10px;padding:16px}
+.studio summary{cursor:pointer;padding-block:10px;text-decoration:underline}
+.studio .specimen{background:white;color:#12251f;padding:24px;margin:16px 0;border-radius:10px}
+.specimen svg{width:100%;max-height:170px}
+.studio [role=alert]{color:#932136;font-weight:600;margin:12px 0}
+.studio [role=status]{margin-block:14px}
+.studio .axes{margin-top:16px}
+.studio .shapes{max-height:240px;overflow:auto}
+@media(max-width:640px){.studio :is(.inputs,.axes){grid-template-columns:100%;gap:10px}.studio .specimen{padding:12px}}
+.studio[data-operation=check-font]>label{margin-bottom:18px}
+.studio input[type=file]{box-sizing:border-box;max-width:100%;position:static;transform:none;opacity:1;height:auto;cursor:pointer}
+.studio,.studio fieldset,.studio .pick{min-width:0;max-width:100%;box-sizing:border-box}
