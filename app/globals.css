@@ -54,7 +54,7 @@
 .studio button:not(.ss-button):is(:hover,[aria-pressed=true]),.studio input:hover::file-selector-button{background:#174638;color:white}
 .studio button:active{transform:translateY(2px);filter:brightness(.8)}
 .studio button:disabled{opacity:.56;cursor:not-allowed}
-.studio .ss-button{width:100%;min-height:54px}
+.studio .inputs>button{margin:0;min-height:54px}
 .studio .ss-button[aria-disabled=true]{opacity:.72}
 .studio .pick{grid-column:1/-1;border:2px dashed #52645c;border-radius:10px;padding:16px}
 .studio summary{cursor:pointer;padding-block:10px;text-decoration:underline}
