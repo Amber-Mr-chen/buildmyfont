@@ -15,7 +15,7 @@ function Table({table,u}:{table:NonNullable<NativeRouteProps['content']['section
 
 function SectionBody({section,u}:{section:NativeRouteProps['content']['sections'][number];u:ReturnType<typeof uiStringsFor>}){return <>
   <p>{inlineLinks(section.body)}</p>
-  {section.items&&(section.id==='plans'?<Plans>{section.items.map(item=><PlanCard key={item.title} name={item.title} price={item.body.split('. ')[0]} features={[inlineLinks(item.body)]} action={item.title === 'Free' ? <a href="#tool">Try the font maker</a> : <span className="ss-plan-note">Coming soon</span>}/>)}</Plans>:<Points items={section.items.map(item=>({title:item.title,text:inlineLinks(item.body)}))}/>)}
+  {section.items&&(section.id==='plans'?<div className="ss-stack">{section.items.map(item=><Plans key={item.title}><PlanCard name={item.title} price={item.body.split('. ')[0]} features={[<div key="description" className="ss-flow"><p>{inlineLinks(item.body)}</p></div>]} action={item.title === 'Free' ? <a href="#tool">Try the font maker</a> : <span className="ss-plan-note">Coming soon</span>}/></Plans>)}</div>:<Points items={section.items.map(item=>({title:item.title,text:inlineLinks(item.body)}))}/>)}
   {section.steps&&<Points ordered items={section.steps.map(item=>({title:item.title,text:inlineLinks(item.body)}))}/>}
   {section.table&&<Table table={section.table} u={u}/>} 
 </>}
@@ -27,7 +27,7 @@ export function Page(props:NativeRouteProps & {children?:ReactNode}){
  {hasTool&&<Container><p>{inlineLinks(c.heroText)}</p></Container>}
  {c.sections.map(section=><Section key={section.id} id={section.id} title={section.title}><SectionBody section={section} u={uiStringsFor('en')}/></Section>)}
  {c.faq?.length && !c.sections.some(section=>section.id==='faq')?<Section id="faq" title="FAQ"><Faq items={c.faq.map(q=>({...q,answer:inlineLinks(q.answer)}))}/></Section>:null}
- <Container className="ss-closing">{c.ctas.filter(a=>a.action!=='checkout').map(a=><p key={a.label}><a href={a.href || '#tool'}>{a.label}</a></p>)}</Container>
+ <Container className="ss-closing">{props.route.path==='/'?<><p>Try your own headline.</p><a className="ss-primary" href="#tool">{uiStringsFor('en').startInk}</a></>:c.ctas.filter(a=>a.action!=='checkout').map(a=><p key={a.label}><a href={a.href || '#tool'}>{a.label}</a></p>)}</Container>
  </main><SiteFooter {...props}/></>;
 }
 export function Pricing(p:NativeRouteProps){return <Page {...p}><Workbench id="build-font" u={uiStringsFor('en')}/></Page>}
