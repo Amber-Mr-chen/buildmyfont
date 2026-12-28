@@ -83,36 +83,37 @@ export function Workbench({id,u}:{id:string;u:UiStrings}){
  const c=chars.includes(focus)?focus:chars[0];
  const field=(label:string,key:string,value:string,set:(s:string)=>void)=><label>{label}<input data-tool-input={key} maxLength={100} value={value} onChange={e=>{set(e.target.value);E('')}}/></label>;
  return <div className="studio" data-operation={id} data-capability={id} data-state={state}>
- {home&&!draft&&<div className="specimen"><Proof text="NIGHT MARKET" d={design('Market',['bold','narrow'])}/></div>}
- <fieldset disabled={busy} className="inputs">
+ <div className="ss-stack"><fieldset disabled={busy} style={home&&!image?{"--gutter":"var(--ss-related)"} as React.CSSProperties:undefined} className={home&&!image?"ss-grid":"inputs"}>
  {home&&<><label>{u.sourceLabel}<select data-tool-input="bmsource" value={source} onChange={e=>S(e.target.value)}>{['style','image','logo','hand','test'].map((k,i)=><option value={k} key={k}>{[u.styleSource,u.imageSource,u.logoSource,u.handSource,u.testSource][i]}</option>)}</select></label>{field(u.nameLabel,'bmname',name,N)}</>}
- {!desktop&&<label className="pick" onDragOver={e=>e.preventDefault()} onDrop={e=>{e.preventDefault();if(e.dataTransfer.files[0])pick(e.dataTransfer.files[0])}}>{u.chooseImage}<input type="file" accept="image/png,image/jpeg,image/webp" data-tool-input="bmfile" onChange={e=>pick(e.target.files?.[0])}/>{image&&file?.name}</label>}
  {image?<>
  {field(u.orderLabel,'bmorder',order,O)}<details><summary>{u.moreInk}</summary><label>{u.thresholdLabel} <output>{threshold}</output><input type="range" min="1" max="254" value={threshold} onChange={e=>Q(+e.target.value)}/></label><label><input type="checkbox" checked={invert} onChange={e=>I(e.target.checked)}/>{u.invertInk}</label></details></>:field(u.styleLabel,'bmstyle',style,P)}
  {(home||desktop)&&field(u.headLabel,home?'headline':'first',text,value=>{T(value);if(draft&&valid(value))change({...draft,text:value})})}{desktop&&field(u.secondLabel,'second',second,B)}{logo&&field(u.reviseLabel,'revision',revision,V)}
+ {!desktop&&<details open={image} ><summary>{u.chooseImage}</summary><label className="pick" onDragOver={e=>e.preventDefault()} onDrop={e=>{e.preventDefault();if(e.dataTransfer.files[0])pick(e.dataTransfer.files[0])}}>{u.chooseImage}<input type="file" accept="image/png,image/jpeg,image/webp" data-tool-input="bmfile" onChange={e=>pick(e.target.files?.[0])}/>{image&&file?.name}</label></details>}
  </fieldset>
- <div className="inputs"><PrimaryAction className="ss-button" data-tool-primary="true" data-tool-run={id} aria-disabled={busy||missing||undefined} onClick={()=>run()}>{busy?u.workingInk:missing?image?u.chooseImage:u.styleLabel:u.startInk}</PrimaryAction>
- {home&&!draft&&<button type="button" data-shipsite-sample="" data-shipsite-example="" disabled={busy} onClick={()=>run(true)}>{u.sampleType}</button>}</div>
+ <div className="ss-cluster"><PrimaryAction className="ss-button" data-tool-primary="true" data-tool-run={id} aria-disabled={busy||missing||undefined} onClick={()=>run()}>{busy?u.workingInk:missing?image?u.chooseImage:u.styleLabel:u.startInk}</PrimaryAction>
+ </div></div>
+ {home&&!draft&&<figure className="specimen"><Proof text="NIGHT MARKET" d={design('Market',['bold','narrow'])}/><figcaption><button type="button" data-shipsite-sample="" data-shipsite-example="" disabled={busy} onClick={()=>run(true)}>{u.sampleType}</button></figcaption></figure>}
  {home&&<p>Preview free · <a href="/pricing/">One export or five credits</a> · Coming soon</p>}
  {error&&<p role="alert">{error}</p>}
  <div data-tool-output={id} data-state={state}>{draft&&d&&<>
  <div className="specimen" data-layout={layout}><Proof text={draft.text} d={d}/>{draft.second&&<Proof text={draft.second} d={d}/>}</div>
  {draft.shapes.length>0&&<p>Drawn in the reference style: {chars.filter(k=>!d.originals[k]).join(' ')||'No extra letters needed'}</p>}
- <p>Spacing checked · {Object.keys(d.pairs).length ? `Adjusted pairs: ${Object.keys(d.pairs).join(', ')}` : 'No tight pairs'}</p>
- <p role="status">{draft.text} {draft.second} {draft.matched.join(', ')} {draft.unknown.length>0&&u.ignoredInk+draft.unknown.join(', ')}</p>
+ <div className="ss-repel"><p>Spacing checked · {Object.keys(d.pairs).length ? `Adjusted pairs: ${Object.keys(d.pairs).join(', ')}` : 'No tight pairs'}</p>
+ <p role="status">{draft.text} {draft.second} {draft.matched.join(', ')} {draft.unknown.length>0&&u.ignoredInk+draft.unknown.join(', ')}</p></div>
  {draft.shapes.length>0&&<><p>{draft.shapes.length} {u.shapesCount}, {Object.keys(d.originals).length} {u.mappedCount}, {Object.keys(d.locked).length} {u.lockedCount}</p>
  <div className="shapes">{draft.shapes.map((s,i)=><button key={i} data-shape={i} aria-label={`${u.shapeLabel} ${i+1}`} aria-pressed={selected.includes(i)} onClick={()=>A(selected.includes(i)?selected.filter(j=>i!==j):[...selected,i])}><svg width="40" height="50" viewBox={`${s.x} ${s.y} ${s.w} ${s.h}`}><path fill="currentColor" d={pathData(s.paths)}/></svg></button>)}</div>
  <button disabled={selected.length<2} onClick={()=>combine()}>{u.combineInk}</button><button disabled={!selected.length} onClick={()=>combine(true)}>{u.discardInk}</button><button onClick={map}>{u.mapInk}</button><button disabled={!Object.keys(d.originals).length} onClick={()=>edit({locked:{...d.locked,...Object.fromEntries(Object.keys(d.originals).map(k=>[k,letter(k,d)]))}})}>{u.lockInk}</button></>}
- <div className="axes">{(['weight','width','slant','spacing'] as const).map((k,i)=><label key={k}>{[u.weightLabel,u.widthLabel,u.slantLabel,u.spaceLabel][i]} <output>{d[k]}</output><input type="range" min={[12,65,-24,20][i]} max={[65,160,24,240][i]} value={d[k]} onChange={e=>edit({[k]:+e.target.value})}/></label>)}</div>
- <label>{u.pickLetter}<select value={c} onChange={e=>G(e.target.value)}>{chars.map(x=><option key={x}>{x}</option>)}</select></label>
+ <div className="ss-grid" style={{"--gutter":"var(--ss-related)"} as React.CSSProperties}>{(['weight','width','slant','spacing'] as const).map((k,i)=><label key={k}>{[u.weightLabel,u.widthLabel,u.slantLabel,u.spaceLabel][i]} <output>{d[k]}</output><input type="range" min={[12,65,-24,20][i]} max={[65,160,24,240][i]} value={d[k]} onChange={e=>edit({[k]:+e.target.value})}/></label>)}</div>
+ <div className="ss-cluster"><label>{u.pickLetter}<select value={c} onChange={e=>G(e.target.value)}>{chars.map(x=><option key={x}>{x}</option>)}</select></label>
  <button onClick={()=>{const locked={...d.locked};if(locked[c])delete locked[c];else locked[c]=letter(c,d);edit({locked})}}>{d.locked[c]?u.unlockLabel:u.lockLabel}</button>
  <button disabled={!!d.locked[c]} onClick={()=>edit({redraw:{...d.redraw,[c]:(d.redraw[c]||0)+1}})}>{u.redrawLabel}</button>
  <button disabled={!history.length} onClick={()=>{T(history.at(-1)!.text);D(history.at(-1));H(history.slice(0,-1));A([]);E('')}}>{u.undoLabel}</button>
  <label>{u.sceneLabel}<select value={layout} onChange={e=>L(e.target.value)}><option value="wide">{u.wideLabel}</option><option value="square">{u.squareLabel}</option><option value="portrait">{u.portraitLabel}</option></select></label>
- <button onClick={()=>L('wide')}>{u.resetLabel}</button>
+ <button onClick={()=>L('wide')}>{u.resetLabel}</button></div>
+ <div className="ss-cluster">
  {home&&<FormatCheck key={JSON.stringify([draft.d,draft.text])} draft={draft}/> }
  <button onClick={save}>{u.saveText}</button>
- <button onClick={async()=>{try{await navigator.clipboard.writeText(draft.text);Notify(`${u.copiedText}: ${draft.text}`)}catch{Notify(u.copyFail)}}}>{u.copyText}</button>
+ <button onClick={async()=>{try{await navigator.clipboard.writeText(draft.text);Notify(`${u.copiedText}: ${draft.text}`)}catch{Notify(u.copyFail)}}}>{u.copyText}</button></div>
  </>}</div>
  {saved.length>0&&<details><summary>{u.saveList}</summary>{saved.map((v,i)=><button key={i} onClick={()=>{change(v);N(v.d.name);T(v.text);B(v.second);Notify(`${u.restoreText}: ${v.d.name}`)}}>{u.restoreText} {v.d.name}: {v.text}</button>)}</details>}
  {notice&&<p role="status">{notice}</p>}</div>
