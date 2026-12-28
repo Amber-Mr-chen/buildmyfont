@@ -1396,5 +1396,8 @@
       "google_sign_in"
     ],
     "reviewPricing": true
+  },
+  "analyticsTags": {
+    "ga4": "G-S3CLWB8P50"
   }
 }
