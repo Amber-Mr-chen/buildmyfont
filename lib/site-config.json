@@ -6,1369 +6,1395 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "AI Font Generator with Free Editable Previews | BuildMyFont",
-    "description": "Try the BuildMyFont AI font generator free. Start with a description, image or logo, lock your letters and test new words before paying for font files.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "AI Font Generator",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "43c73ef73ffb9976ed2e0e4518d96a342394d6662d9fbb407abe8f68c9c42e65",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:af3d61be014872e2ee028a567b904751d32f5493caf1dce19a7f317b3644a5ad",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "AI Font Generator Pricing | BuildMyFont",
-    "description": "Compare BuildMyFont AI font generator pricing for a single client handoff or several revisions. Preview free and pay once for the exports you need.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "43c73ef73ffb9976ed2e0e4518d96a342394d6662d9fbb407abe8f68c9c42e65",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:a0efb1bce2878f777e960dad16750b8967b5ddd219315c69b632139e25768a50",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/ai-font-generator-from-image/",
-    "contentKey": "fromImage",
-    "title": "AI Font Generator From Image | BuildMyFont",
-    "description": "Trace your own lettering from a PNG or JPG. Compare the outlines with your drawing and try new words in a free font preview.",
-    "index": false,
-    "canonical": "/ai-font-generator-from-image/",
-    "navLabel": "Font From Image",
-    "role": "tool_variant",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:89235ebe0aa1a70606b2a77cb44a107b1d393b54707507118421597f0aaacc52",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/ai-font-generator-ttf/",
-    "contentKey": "ttf",
-    "title": "AI Font Generator: TTF for Desktop Use | BuildMyFont",
-    "description": "Describe a style and preview an English TTF for free. Compare two headlines, refine letter spacing and check the file before a paid export with BuildMyFont.",
-    "index": false,
-    "canonical": "/ai-font-generator-ttf/",
-    "navLabel": "TTF Generator",
-    "role": "tool_variant",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:0eacde8f6bc680241141137a1dc36bbcef7746a758ee3c230819757d5cabbb33",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/image-to-ttf/",
-    "contentKey": "imageToTtf",
-    "title": "Image to TTF Converter for Drawn Alphabets | BuildMyFont",
-    "description": "Turn a sheet of drawn letters into a TrueType font. Use the BuildMyFont image to TTF converter to match each outline to the character you want to type.",
-    "index": false,
-    "canonical": "/image-to-ttf/",
-    "navLabel": "Image to TTF",
-    "role": "tool_variant",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:e055331dc78416c57a6566ca82ef0d611b3c84a105129764d5a908e803158210",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/create-font-from-logo/",
-    "contentKey": "logo",
-    "title": "Create a Font From Logo Lettering | BuildMyFont",
-    "description": "Turn your original wordmark into a font for a new headline. Lock approved letters and review the differences letter by letter with BuildMyFont.",
-    "index": false,
-    "canonical": "/create-font-from-logo/",
-    "navLabel": "Font From Logo",
-    "role": "tool_variant",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:50b6f850b95f9fd220414ea7bcc37ca2b0d8ba9a14d8e2b4e5ce0d58a8fc6bb0",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/handwriting-to-font/",
-    "contentKey": "handwriting",
-    "title": "Handwriting to Font From a Scan | BuildMyFont",
-    "description": "Make a typeable font from your handwritten letters. Match dots to stems, line up samples and preview your writing before export with BuildMyFont.",
-    "index": false,
-    "canonical": "/handwriting-to-font/",
-    "navLabel": "Handwriting to Font",
-    "role": "tool_variant",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:f26ef0b638a14a5f998f35b89a3d399c3a172326815ecff314e436fc8a22448b",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/font-quality-checker/",
-    "contentKey": "checker",
-    "title": "Font Quality Checker for TTF, OTF and WOFF2 | BuildMyFont",
-    "description": "Check a font file against your exact text. The BuildMyFont font quality checker points to missing characters and spacing collisions in the line.",
-    "index": false,
-    "canonical": "/font-quality-checker/",
-    "navLabel": "Font Quality Checker",
-    "role": "tool_adjacent",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:3b5d672698583313e6fa9d187bc862820d79915906ce671a563c0484e7e316fd",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/about/",
-    "contentKey": "about",
-    "title": "About BuildMyFont | How It Works and Who Runs It",
-    "description": "See how BuildMyFont turns a design idea or original lettering into type you can reuse when the words change, and find out who runs the site.",
-    "index": false,
-    "canonical": "/about/",
-    "navLabel": "About",
-    "role": "about",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:684f46d9033c6c0d389e9fe7e31b327c1c2e46c59d89bd9ee50e86459618337e",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact BuildMyFont Support",
-    "description": "Use the BuildMyFont support form to report a font issue, suggest a feature or ask about an export purchase, a refund or your data.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:49cfd4f910faf901d815099a15569cca8b7a0ff1997c8e4f9f952264df2d3193",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "BuildMyFont Privacy Policy",
-    "description": "How BuildMyFont uses lettering samples, preview text, order details and support messages, and how to request access or deletion.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:af2e0ee5d19e29ce916b5736fd71456c6b988e874007f2e2dca109dd2bf03dfc",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "BuildMyFont Terms of Service",
-    "description": "Read the terms for using original artwork, buying font exports and checking your font before you publish or share it.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:a45634d30e21c08073bd9ca58b057747db28d1d30b43fcc3024e12cb19c32376",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/refunds/",
-    "contentKey": "refunds",
-    "title": "BuildMyFont Refunds | Export Refund Policy",
-    "description": "Read how BuildMyFont handles an undelivered font export, missing credits or a duplicate charge and where to request a refund.",
-    "index": false,
-    "canonical": "/refunds/",
-    "navLabel": "Refunds",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:f62cbddf7c3b987360c01aabca1ff0e823785533262b64c04026ee3dcf7d1cca",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "BuildMyFont Cookie Policy",
-    "description": "Understand browser cookies, how blocking them can affect sign-in and what clearing site data does to your BuildMyFont records.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "BuildMyFont Cookie Policy",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:c217692b2f67f4a3877ff22e0871224be3c31153627e88da472a8aef7db13d77",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "BuildMyFont Refund Request | What to Send",
-    "description": "Prepare a BuildMyFont refund request with your order reference and a short description of the charge, credit or font file problem.",
-    "index": false,
-    "canonical": "/refund/",
-    "navLabel": "BuildMyFont Refund Request | What to Send",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:e4c8a7ebc12c2e09805c5ac6fea168d06bee652a638781323df5e031853765e9",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "AI Font Generator with Free Editable Previews | BuildMyFont",
+      "description": "Try the BuildMyFont AI font generator free. Start with a description, image or logo, lock your letters and test new words before paying for font files.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "AI Font Generator",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "43c73ef73ffb9976ed2e0e4518d96a342394d6662d9fbb407abe8f68c9c42e65",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:af3d61be014872e2ee028a567b904751d32f5493caf1dce19a7f317b3644a5ad",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "AI Font Generator Pricing | BuildMyFont",
+      "description": "Compare BuildMyFont AI font generator pricing for a single client handoff or several revisions. Preview free and pay once for the exports you need.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "43c73ef73ffb9976ed2e0e4518d96a342394d6662d9fbb407abe8f68c9c42e65",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:a0efb1bce2878f777e960dad16750b8967b5ddd219315c69b632139e25768a50",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/ai-font-generator-from-image/",
+      "contentKey": "fromImage",
+      "title": "AI Font Generator From Image | BuildMyFont",
+      "description": "Trace your own lettering from a PNG or JPG. Compare the outlines with your drawing and try new words in a free font preview.",
+      "index": false,
+      "canonical": "/ai-font-generator-from-image/",
+      "navLabel": "Font From Image",
+      "role": "tool_variant",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:89235ebe0aa1a70606b2a77cb44a107b1d393b54707507118421597f0aaacc52",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/ai-font-generator-ttf/",
+      "contentKey": "ttf",
+      "title": "AI Font Generator: TTF for Desktop Use | BuildMyFont",
+      "description": "Describe a style and preview an English TTF for free. Compare two headlines, refine letter spacing and check the file before a paid export with BuildMyFont.",
+      "index": false,
+      "canonical": "/ai-font-generator-ttf/",
+      "navLabel": "TTF Generator",
+      "role": "tool_variant",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:0eacde8f6bc680241141137a1dc36bbcef7746a758ee3c230819757d5cabbb33",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/image-to-ttf/",
+      "contentKey": "imageToTtf",
+      "title": "Image to TTF Converter for Drawn Alphabets | BuildMyFont",
+      "description": "Turn a sheet of drawn letters into a TrueType font. Use the BuildMyFont image to TTF converter to match each outline to the character you want to type.",
+      "index": false,
+      "canonical": "/image-to-ttf/",
+      "navLabel": "Image to TTF",
+      "role": "tool_variant",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:e055331dc78416c57a6566ca82ef0d611b3c84a105129764d5a908e803158210",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/create-font-from-logo/",
+      "contentKey": "logo",
+      "title": "Create a Font From Logo Lettering | BuildMyFont",
+      "description": "Turn your original wordmark into a font for a new headline. Lock approved letters and review the differences letter by letter with BuildMyFont.",
+      "index": false,
+      "canonical": "/create-font-from-logo/",
+      "navLabel": "Font From Logo",
+      "role": "tool_variant",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:50b6f850b95f9fd220414ea7bcc37ca2b0d8ba9a14d8e2b4e5ce0d58a8fc6bb0",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/handwriting-to-font/",
+      "contentKey": "handwriting",
+      "title": "Handwriting to Font From a Scan | BuildMyFont",
+      "description": "Make a typeable font from your handwritten letters. Match dots to stems, line up samples and preview your writing before export with BuildMyFont.",
+      "index": false,
+      "canonical": "/handwriting-to-font/",
+      "navLabel": "Handwriting to Font",
+      "role": "tool_variant",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:f26ef0b638a14a5f998f35b89a3d399c3a172326815ecff314e436fc8a22448b",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/font-quality-checker/",
+      "contentKey": "checker",
+      "title": "Font Quality Checker for TTF, OTF and WOFF2 | BuildMyFont",
+      "description": "Check a font file against your exact text. The BuildMyFont font quality checker points to missing characters and spacing collisions in the line.",
+      "index": false,
+      "canonical": "/font-quality-checker/",
+      "navLabel": "Font Quality Checker",
+      "role": "tool_adjacent",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:3b5d672698583313e6fa9d187bc862820d79915906ce671a563c0484e7e316fd",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About BuildMyFont | How It Works and Who Runs It",
+      "description": "See how BuildMyFont turns a design idea or original lettering into type you can reuse when the words change, and find out who runs the site.",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:684f46d9033c6c0d389e9fe7e31b327c1c2e46c59d89bd9ee50e86459618337e",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact BuildMyFont Support",
+      "description": "Use the BuildMyFont support form to report a font issue, suggest a feature or ask about an export purchase, a refund or your data.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:49cfd4f910faf901d815099a15569cca8b7a0ff1997c8e4f9f952264df2d3193",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "BuildMyFont Privacy Policy",
+      "description": "How BuildMyFont uses lettering samples, preview text, order details and support messages, and how to request access or deletion.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:af2e0ee5d19e29ce916b5736fd71456c6b988e874007f2e2dca109dd2bf03dfc",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "BuildMyFont Terms of Service",
+      "description": "Read the terms for using original artwork, buying font exports and checking your font before you publish or share it.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:a45634d30e21c08073bd9ca58b057747db28d1d30b43fcc3024e12cb19c32376",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/refunds/",
+      "contentKey": "refunds",
+      "title": "BuildMyFont Refunds | Export Refund Policy",
+      "description": "Read how BuildMyFont handles an undelivered font export, missing credits or a duplicate charge and where to request a refund.",
+      "index": false,
+      "canonical": "/refunds/",
+      "navLabel": "Refunds",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:f62cbddf7c3b987360c01aabca1ff0e823785533262b64c04026ee3dcf7d1cca",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "BuildMyFont Cookie Policy",
+      "description": "Understand browser cookies, how blocking them can affect sign-in and what clearing site data does to your BuildMyFont records.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "BuildMyFont Cookie Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:c217692b2f67f4a3877ff22e0871224be3c31153627e88da472a8aef7db13d77",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "BuildMyFont Refund Request | What to Send",
+      "description": "Prepare a BuildMyFont refund request with your order reference and a short description of the charge, credit or font file problem.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "BuildMyFont Refund Request | What to Send",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:e4c8a7ebc12c2e09805c5ac6fea168d06bee652a638781323df5e031853765e9",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    }
+  ],
   "nav": [
-  {
-    "label": "AI Font Generator",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  }
-],
+    {
+      "label": "AI Font Generator",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#53e6bb",
-  "surface": "#ffffff",
-  "text": "#092821",
-  "accent": "#004738",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "buttonGeometry": "",
-  "sectionSequence": [],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    ""
-  ],
-  "typeScale": 1.28,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 80,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#53e6bb",
     "surface": "#ffffff",
     "text": "#092821",
     "accent": "#004738",
-    "secondary": "#92214b",
-    "gradient": {
-      "angle": 150,
-      "from": "#49d3ab",
-      "to": "#3ab694"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "buttonGeometry": "",
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      ""
+    ],
+    "typeScale": 1.28,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 80,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#53e6bb",
+      "surface": "#ffffff",
+      "text": "#092821",
+      "accent": "#004738",
+      "secondary": "#92214b",
+      "gradient": {
+        "angle": 150,
+        "from": "#49d3ab",
+        "to": "#3ab694"
+      },
+      "font": "'DM Sans', sans-serif",
+      "headingFont": "'Manrope', sans-serif"
     },
-    "font": "'DM Sans', sans-serif",
-    "headingFont": "'Manrope', sans-serif"
-  },
-  "variantDefaults": {},
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 0.85,
-      "group": 1.1,
-      "section": 1.05
+    "variantDefaults": {},
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.85,
+        "group": 1.1,
+        "section": 1.05
+      },
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.75,
+        "distance": 0.7,
+        "ease": "ease-out"
+      }
     },
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.75,
-      "distance": 0.7,
-      "ease": "ease-out"
-    }
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Your letters survive the rewrite.",
+      "lede": "Lock the letters you drew and test a new headline in a font you can edit."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Your letters survive the rewrite.",
-    "lede": "Lock the letters you drew and test a new headline in a font you can edit."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
   "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
-      },
-      {
-        "type": "stack",
-        "variant": "HeroTool",
-        "children": [
-          {
-            "type": "hero"
-          },
-          {
-            "type": "tool",
-            "variant": "原句占满输入面，运行后同一基线区分锁字与新字",
-            "capability": "build-font"
-          }
-        ]
-      },
-      {
-        "type": "group",
-        "children": [
-          {
-            "type": "prose",
-            "source": "workbench"
-          },
-          {
-            "type": "steps",
-            "source": "example"
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "prose",
-            "source": "proof",
-            "span": 8
-          },
-          {
-            "type": "media",
-            "source": "proof",
-            "span": 4
-          }
-        ]
-      },
-      {
-        "type": "stack",
-        "children": [
-          {
-            "type": "prose",
-            "source": "limits"
-          },
-          {
-            "type": "prose",
-            "source": "delivery"
-          },
-          {
-            "type": "faq"
-          }
-        ]
-      },
-      {
-        "type": "actions",
-        "source": "return"
-      },
-      {
-        "type": "footer"
-      }
-    ]
-  }
-},
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "variant": "HeroTool",
+          "children": [
+            {
+              "type": "hero"
+            },
+            {
+              "type": "tool",
+              "variant": "原句占满输入面，运行后同一基线区分锁字与新字",
+              "capability": "build-font"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "prose",
+              "source": "workbench"
+            },
+            {
+              "type": "steps",
+              "source": "example"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "prose",
+              "source": "proof",
+              "span": 8
+            },
+            {
+              "type": "media",
+              "source": "proof",
+              "span": 4
+            }
+          ]
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "prose",
+              "source": "limits"
+            },
+            {
+              "type": "prose",
+              "source": "delivery"
+            },
+            {
+              "type": "faq"
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "source": "return"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
   "routeCompositions": {
-  "/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "stack",
-          "variant": "HeroTool",
-          "children": [
-            {
-              "type": "hero"
-            },
-            {
-              "type": "tool",
-              "variant": "原句占满输入面，运行后同一基线区分锁字与新字",
-              "capability": "build-font"
-            }
-          ]
-        },
-        {
-          "type": "group",
-          "children": [
-            {
-              "type": "prose",
-              "source": "workbench"
-            },
-            {
-              "type": "steps",
-              "source": "example"
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "prose",
-              "source": "proof",
-              "span": 8
-            },
-            {
-              "type": "media",
-              "source": "proof",
-              "span": 4
-            }
-          ]
-        },
-        {
-          "type": "stack",
-          "children": [
-            {
-              "type": "prose",
-              "source": "limits"
-            },
-            {
-              "type": "prose",
-              "source": "delivery"
-            },
-            {
-              "type": "faq"
-            }
-          ]
-        },
-        {
-          "type": "actions",
-          "source": "return"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "stack",
-          "variant": "HeroTool",
-          "children": [
-            {
-              "type": "hero"
-            },
-            {
-              "type": "tool",
-              "variant": "原句占满输入面，运行后同一基线区分锁字与新字",
-              "capability": "build-font"
-            }
-          ]
-        },
-        {
-          "type": "group",
-          "children": [
-            {
-              "type": "prose",
-              "source": "workbench"
-            },
-            {
-              "type": "steps",
-              "source": "example"
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "prose",
-              "source": "proof",
-              "span": 8
-            },
-            {
-              "type": "media",
-              "source": "proof",
-              "span": 4
-            }
-          ]
-        },
-        {
-          "type": "stack",
-          "children": [
-            {
-              "type": "prose",
-              "source": "limits"
-            },
-            {
-              "type": "prose",
-              "source": "delivery"
-            },
-            {
-              "type": "faq"
-            }
-          ]
-        },
-        {
-          "type": "actions",
-          "source": "return"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  }
-},
-  "capabilities": [],
-  "toolSpecs": [
-  {
-    "id": "build-font",
-    "title": "AI Font Generator",
-    "jtbd": "Generate editable glyphs from style text, a reference image or a logo, overlay and lock originals, fit missing letters to new copy, adjust and repair spacing, preview real type and export rechecked TTF, OTF and WOFF2 files with a report.",
-    "inputs": [
-      {
-        "id": "bmname",
-        "kind": "text",
-        "label": "Font name"
-      },
-      {
-        "id": "bmsource",
-        "kind": "select",
-        "label": "Start from",
-        "required": true,
-        "options": [
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
           {
-            "value": "style",
-            "label": "Style description"
+            "type": "nav"
           },
           {
-            "value": "image",
-            "label": "Drawn alphabet"
-          },
-          {
-            "value": "logo",
-            "label": "Logo or wordmark"
-          },
-          {
-            "value": "hand",
-            "label": "Handwriting scan"
-          },
-          {
-            "value": "test",
-            "label": "Existing font test"
-          }
-        ]
-      },
-      {
-        "id": "headline",
-        "kind": "text",
-        "label": "Headline",
-        "required": true
-      },
-      {
-        "id": "bmstyle",
-        "kind": "text",
-        "label": "Describe the style",
-        "multiline": true
-      },
-      {
-        "id": "bmfile",
-        "kind": "file",
-        "label": "Reference image",
-        "required": true,
-        "typical": {
-          "kind": "photo",
-          "profile": "High contrast PNG or JPG of separated letters"
-        }
-      }
-    ],
-    "output": {
-      "label": "Editable proof",
-      "description": "Live headline, matched style words, editable outlines, lock and repair differences, coverage and versioned TTF, OTF, WOFF2 and report after approval and purchase."
-    },
-    "acceptance": [
-      {
-        "id": "poster",
-        "given": {
-          "bmsource": "style",
-          "headline": "NIGHT MARKET",
-          "bmstyle": "bold narrow"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "NIGHT MARKET"
-          },
-          {
-            "kind": "contains",
-            "value": "bold"
-          },
-          {
-            "kind": "contains",
-            "value": "narrow"
-          }
-        ]
-      },
-      {
-        "id": "trace",
-        "given": {
-          "bmsource": "image",
-          "headline": "IL"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "2 shapes"
-          }
-        ],
-        "files": {
-          "bmfile": {
-            "name": "ink.png",
-            "mimeType": "image/png",
-            "base64": "iVBORw0KGgoAAAANSUhEUgAAAFAAAAAyCAYAAADLLVz8AAABFklEQVR4AezaQQ6DMBBD0bj3v3O6nhGgGLcIxEdi4RKT6DHLfiZXJPAZXJEAgBHfGAACGAqE9eUJlDSk7Ts8w2Fd2t5T0mHvqofLgFcd6Gn7ABh+MQABDAXCOhMIYCgQ1t84gSFZrQNYPewEoE1WCwBWDzsBaJPVAoDVw04A2mS1AGD1sBOANlktAFg97ASgTVYLAFYPOwFok9XCQwDroe+UAAy/BoAAhgJhnQkEMBQI60wggKFAWGcCAQwFwjoTCGAoENaZwNsChgdbqUva/dOn5D9b2bOvYQK7iJkBNMH6cgC7iJkBNMH6cgC7iJkBNMH68mXAOefYu/tLf5n39vzH72fOvQx45uVv6AAYfmUAAQwFwvoXAAD//y14Z58AAAAGSURBVAMAU5GlNGHPpfwAAAAASUVORK5CYII="
-          }
-        }
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The font libraries load from this site. Artwork and copy stay on your device."
-  },
-  {
-    "id": "desktop-font",
-    "title": "TTF Generator",
-    "jtbd": "Generate an installable English TTF from a style description, preview two headlines, flag missing characters by position, edit pair kerning and reload the versioned file to verify spacing before download.",
-    "inputs": [
-      {
-        "id": "bmstyle",
-        "kind": "text",
-        "label": "Style description",
-        "required": true
-      },
-      {
-        "id": "first",
-        "kind": "text",
-        "label": "First headline",
-        "required": true
-      },
-      {
-        "id": "second",
-        "kind": "text",
-        "label": "Second headline",
-        "required": true
-      }
-    ],
-    "output": {
-      "label": "TTF proof",
-      "description": "Two live headlines with positions, pair adjustments and TTF reload comparison before export."
-    },
-    "acceptance": [
-      {
-        "id": "pair",
-        "given": {
-          "bmstyle": "bold",
-          "first": "WATER",
-          "second": "WAVE"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "WATER"
-          },
-          {
-            "kind": "contains",
-            "value": "WAVE"
-          },
-          {
-            "kind": "contains",
-            "value": "WA"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "This site loads its font libraries locally. Your text stays in this browser."
-  },
-  {
-    "id": "sheet-font",
-    "title": "Image to TTF",
-    "jtbd": "Segment a drawn alphabet image, map each shape to a character and convert the mapped outlines to a TTF file.",
-    "inputs": [
-      {
-        "id": "bmfile",
-        "kind": "file",
-        "label": "Alphabet sheet",
-        "required": true,
-        "typical": {
-          "kind": "photo",
-          "profile": "PNG sheet with isolated ink shapes"
-        }
-      },
-      {
-        "id": "bmorder",
-        "kind": "text",
-        "label": "Letter order",
-        "required": true
-      }
-    ],
-    "output": {
-      "label": "Mapped letters",
-      "description": "Ordered character proof from traced paths and a reloaded TTF for export."
-    },
-    "acceptance": [
-      {
-        "id": "map",
-        "given": {
-          "bmorder": "IL"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "IL"
-          },
-          {
-            "kind": "contains",
-            "value": "2 mapped"
-          }
-        ],
-        "actions": [
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "click",
-            "target": "Map in order"
-          }
-        ],
-        "files": {
-          "bmfile": {
-            "name": "ink.png",
-            "mimeType": "image/png",
-            "base64": "iVBORw0KGgoAAAANSUhEUgAAAFAAAAAyCAYAAADLLVz8AAABFklEQVR4AezaQQ6DMBBD0bj3v3O6nhGgGLcIxEdi4RKT6DHLfiZXJPAZXJEAgBHfGAACGAqE9eUJlDSk7Ts8w2Fd2t5T0mHvqofLgFcd6Gn7ABh+MQABDAXCOhMIYCgQ1t84gSFZrQNYPewEoE1WCwBWDzsBaJPVAoDVw04A2mS1AGD1sBOANlktAFg97ASgTVYLAFYPOwFok9XCQwDroe+UAAy/BoAAhgJhnQkEMBQI60wggKFAWGcCAQwFwjoTCGAoENaZwNsChgdbqUva/dOn5D9b2bOvYQK7iJkBNMH6cgC7iJkBNMH6cgC7iJkBNMH68mXAOefYu/tLf5n39vzH72fOvQx45uVv6AAYfmUAAQwFwvoXAAD//y14Z58AAAAGSURBVAMAU5GlNGHPpfwAAAAASUVORK5CYII="
-          }
-        }
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Your sheet stays here. The converter loads from this site."
-  },
-  {
-    "id": "logo-font",
-    "title": "Font From Logo",
-    "jtbd": "Trace an original wordmark, lock confirmed letters and generate a font for a revised headline with a per-letter difference report.",
-    "inputs": [
-      {
-        "id": "bmfile",
-        "kind": "file",
-        "label": "Original wordmark",
-        "required": true,
-        "typical": {
-          "kind": "photo",
-          "profile": "Original PNG wordmark with separate letters"
-        }
-      },
-      {
-        "id": "bmorder",
-        "kind": "text",
-        "label": "Original letters",
-        "required": true
-      },
-      {
-        "id": "revision",
-        "kind": "text",
-        "label": "Revised headline",
-        "required": true
-      }
-    ],
-    "output": {
-      "label": "Letter differences",
-      "description": "Locked originals and fitted additions by position in a typeable proof."
-    },
-    "acceptance": [
-      {
-        "id": "revise",
-        "given": {
-          "bmorder": "IL",
-          "revision": "ILL"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "ILL"
-          },
-          {
-            "kind": "contains",
-            "value": "2 locked"
-          }
-        ],
-        "actions": [
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "click",
-            "target": "Map in order"
-          },
-          {
-            "do": "click",
-            "target": "Lock mapped letters"
-          }
-        ],
-        "files": {
-          "bmfile": {
-            "name": "ink.png",
-            "mimeType": "image/png",
-            "base64": "iVBORw0KGgoAAAANSUhEUgAAAFAAAAAyCAYAAADLLVz8AAABFklEQVR4AezaQQ6DMBBD0bj3v3O6nhGgGLcIxEdi4RKT6DHLfiZXJPAZXJEAgBHfGAACGAqE9eUJlDSk7Ts8w2Fd2t5T0mHvqofLgFcd6Gn7ABh+MQABDAXCOhMIYCgQ1t84gSFZrQNYPewEoE1WCwBWDzsBaJPVAoDVw04A2mS1AGD1sBOANlktAFg97ASgTVYLAFYPOwFok9XCQwDroe+UAAy/BoAAhgJhnQkEMBQI60wggKFAWGcCAQwFwjoTCGAoENaZwNsChgdbqUva/dOn5D9b2bOvYQK7iJkBNMH6cgC7iJkBNMH6cgC7iJkBNMH68mXAOefYu/tLf5n39vzH72fOvQx45uVv6AAYfmUAAQwFwvoXAAD//y14Z58AAAAGSURBVAMAU5GlNGHPpfwAAAAASUVORK5CYII="
-          }
-        }
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Your wordmark stays on your device. Font code loads from this site."
-  },
-  {
-    "id": "hand-font",
-    "title": "Handwriting to Font",
-    "jtbd": "Split a handwriting scan, combine detached marks, align samples to a baseline and build a typeable font from mapped letters.",
-    "inputs": [
-      {
-        "id": "bmfile",
-        "kind": "file",
-        "label": "Handwriting scan",
-        "required": true,
-        "typical": {
-          "kind": "photo",
-          "profile": "PNG of handwritten letters including detached dots"
-        }
-      },
-      {
-        "id": "bmorder",
-        "kind": "text",
-        "label": "Letter order",
-        "required": true
-      }
-    ],
-    "output": {
-      "label": "Handwriting proof",
-      "description": "Baseline-aligned mapped letters with attached dots and typeable text."
-    },
-    "acceptance": [
-      {
-        "id": "dot",
-        "given": {
-          "bmorder": "iL"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "iL"
-          },
-          {
-            "kind": "contains",
-            "value": "2 mapped"
-          }
-        ],
-        "actions": [
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "click",
-            "target": "[data-shape]",
-            "nth": [
-              0,
-              1
+            "type": "stack",
+            "variant": "HeroTool",
+            "children": [
+              {
+                "type": "hero"
+              },
+              {
+                "type": "tool",
+                "variant": "原句占满输入面，运行后同一基线区分锁字与新字",
+                "capability": "build-font"
+              }
             ]
           },
           {
-            "do": "click",
-            "target": "Combine selected shapes"
+            "type": "group",
+            "children": [
+              {
+                "type": "prose",
+                "source": "workbench"
+              },
+              {
+                "type": "steps",
+                "source": "example"
+              }
+            ]
           },
           {
-            "do": "click",
-            "target": "Map in order"
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "source": "proof",
+                "span": 8
+              },
+              {
+                "type": "media",
+                "source": "proof",
+                "span": 4
+              }
+            ]
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "limits"
+              },
+              {
+                "type": "prose",
+                "source": "delivery"
+              },
+              {
+                "type": "faq"
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "source": "return"
+          },
+          {
+            "type": "footer"
           }
-        ],
-        "files": {
-          "bmfile": {
-            "name": "dot.png",
-            "mimeType": "image/png",
-            "base64": "iVBORw0KGgoAAAANSUhEUgAAAFAAAAAyCAYAAADLLVz8AAABHUlEQVR4Aeza0RKCIBRFUY7//8+Vr4w6F7da5naGB5IDuLgvldPLCwlMzQsJCIj4WhNQQCgA4+UKTNKS5Qb3sBlPltdMspm76mYZ8KoN3W0dAeGJCSggFIBxK1BAKADj5Qr8fGFsaw3u4er4oeuVAQ9d9Y8mExAepoACQgEYtwIFhAIwXq7AJF/5NQY+3+nxMuDpO7npAgLCgxNQQCgA41bgMwDhU54YtwIhroACQgEYtwIFhAIwbgUKCAVg3AoUEArAuBUoIBSAcSvwZwHhxirxZP1vhmT8XmXNfowV2IsM9gUcBOuHC9iLDPYFHATrhwvYiwz2BRwE64eXAdderpw/7yc9sj/Pf1Xbs+8y4J7Jn5AREJ6ygAJCARh/AwAA//8bpE7YAAAABklEQVQDAAWaujROphT9AAAAAElFTkSuQmCC"
-          }
-        }
+        ]
       }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Your scan stays in this browser. Font code loads from this site."
-  },
-  {
-    "id": "check-font",
-    "title": "Font Quality Checker",
-    "jtbd": "Parse a TTF, OTF or WOFF2 font and test supplied text for missing characters and spacing collisions, reporting affected positions.",
-    "inputs": [
-      {
-        "id": "font",
-        "kind": "file",
-        "label": "Font file",
-        "required": true,
-        "typical": {
-          "kind": "document",
-          "profile": "Desktop TTF or OTF or compressed WOFF2"
-        }
-      },
-      {
-        "id": "copy",
-        "kind": "text",
-        "label": "Test text",
-        "required": true
-      }
-    ],
-    "output": {
-      "label": "Flagged positions",
-      "description": "Character map and contour collision findings by position, including spaces in the index."
     },
-    "acceptance": [
-      {
-        "id": "missing",
-        "given": {
-          "copy": "IA"
-        },
-        "expect": [
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
           {
-            "kind": "contains",
-            "value": "Missing A at position 2"
+            "type": "nav"
           },
           {
-            "kind": "not-contains",
-            "value": "Missing I"
+            "type": "stack",
+            "variant": "HeroTool",
+            "children": [
+              {
+                "type": "hero"
+              },
+              {
+                "type": "tool",
+                "variant": "原句占满输入面，运行后同一基线区分锁字与新字",
+                "capability": "build-font"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "prose",
+                "source": "workbench"
+              },
+              {
+                "type": "steps",
+                "source": "example"
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "source": "proof",
+                "span": 8
+              },
+              {
+                "type": "media",
+                "source": "proof",
+                "span": 4
+              }
+            ]
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "limits"
+              },
+              {
+                "type": "prose",
+                "source": "delivery"
+              },
+              {
+                "type": "faq"
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "source": "return"
+          },
+          {
+            "type": "footer"
           }
-        ],
-        "files": {
-          "font": {
-            "name": "ink.ttf",
-            "mimeType": "font/ttf",
-            "base64": "AAEAAAAJAIAAAwAQY21hcAAMAHwAAACcAAAALGdseWYTFjVwAAAAyAAAABhoZWFkX95DoQAAAOAAAAA2aGhlYQPqAZMAAAEYAAAAJGhtdHgDIAAAAAABPAAAAAhsb2NhAAwAAAAAAUQAAAAGbWF4cAAEAAUAAAFMAAAAIG5hbWUAggTHAAABbAAAABhwb3N0AAMAAAAAAYQAAAAgAAAAAQADAAEAAAAMAAQAIAAAAAQABAABAAAASf//AAAASf///7gAAQAAAAAAAQAAAAAAyAK8AAMAADEhESEAyP84ArwAAQAAAAEAAP+t0XlfDzz1AAMD6AAAAAAAAAAAAAAAAAAAAAAAAAAAAMgCvAAAAAgAAgAAAAAAAAABAAADIP84AAABkAAAAMgAyAABAAAAAAAAAAAAAAAAAAAAAgGQAAABkAAAAAAAAAAMAAAAAQAAAAIABAABAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAEAEgADAAEECQABAAYAAABJAG4AawADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "build-font",
+      "title": "AI Font Generator",
+      "jtbd": "Generate editable glyphs from style text, a reference image or a logo, overlay and lock originals, fit missing letters to new copy, adjust and repair spacing, preview real type and export rechecked TTF, OTF and WOFF2 files with a report.",
+      "inputs": [
+        {
+          "id": "bmname",
+          "kind": "text",
+          "label": "Font name"
+        },
+        {
+          "id": "bmsource",
+          "kind": "select",
+          "label": "Start from",
+          "required": true,
+          "options": [
+            {
+              "value": "style",
+              "label": "Style description"
+            },
+            {
+              "value": "image",
+              "label": "Drawn alphabet"
+            },
+            {
+              "value": "logo",
+              "label": "Logo or wordmark"
+            },
+            {
+              "value": "hand",
+              "label": "Handwriting scan"
+            },
+            {
+              "value": "test",
+              "label": "Existing font test"
+            }
+          ]
+        },
+        {
+          "id": "headline",
+          "kind": "text",
+          "label": "Headline",
+          "required": true
+        },
+        {
+          "id": "bmstyle",
+          "kind": "text",
+          "label": "Describe the style",
+          "multiline": true
+        },
+        {
+          "id": "bmfile",
+          "kind": "file",
+          "label": "Reference image",
+          "required": true,
+          "typical": {
+            "kind": "photo",
+            "profile": "High contrast PNG or JPG of separated letters"
           }
         }
-      }
+      ],
+      "output": {
+        "label": "Editable proof",
+        "description": "Live headline, matched style words, editable outlines, lock and repair differences, coverage and versioned TTF, OTF, WOFF2 and report after approval and purchase."
+      },
+      "acceptance": [
+        {
+          "id": "poster",
+          "given": {
+            "bmsource": "style",
+            "headline": "NIGHT MARKET",
+            "bmstyle": "bold narrow"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "NIGHT MARKET"
+            },
+            {
+              "kind": "contains",
+              "value": "bold"
+            },
+            {
+              "kind": "contains",
+              "value": "narrow"
+            }
+          ]
+        },
+        {
+          "id": "trace",
+          "given": {
+            "bmsource": "image",
+            "headline": "IL"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "2 shapes"
+            }
+          ],
+          "files": {
+            "bmfile": {
+              "name": "ink.png",
+              "mimeType": "image/png",
+              "base64": "iVBORw0KGgoAAAANSUhEUgAAAFAAAAAyCAYAAADLLVz8AAABFklEQVR4AezaQQ6DMBBD0bj3v3O6nhGgGLcIxEdi4RKT6DHLfiZXJPAZXJEAgBHfGAACGAqE9eUJlDSk7Ts8w2Fd2t5T0mHvqofLgFcd6Gn7ABh+MQABDAXCOhMIYCgQ1t84gSFZrQNYPewEoE1WCwBWDzsBaJPVAoDVw04A2mS1AGD1sBOANlktAFg97ASgTVYLAFYPOwFok9XCQwDroe+UAAy/BoAAhgJhnQkEMBQI60wggKFAWGcCAQwFwjoTCGAoENaZwNsChgdbqUva/dOn5D9b2bOvYQK7iJkBNMH6cgC7iJkBNMH6cgC7iJkBNMH68mXAOefYu/tLf5n39vzH72fOvQx45uVv6AAYfmUAAQwFwvoXAAD//y14Z58AAAAGSURBVAMAU5GlNGHPpfwAAAAASUVORK5CYII="
+            }
+          }
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The font libraries load from this site. Artwork and copy stay on your device."
+    },
+    {
+      "id": "desktop-font",
+      "title": "TTF Generator",
+      "jtbd": "Generate an installable English TTF from a style description, preview two headlines, flag missing characters by position, edit pair kerning and reload the versioned file to verify spacing before download.",
+      "inputs": [
+        {
+          "id": "bmstyle",
+          "kind": "text",
+          "label": "Style description",
+          "required": true
+        },
+        {
+          "id": "first",
+          "kind": "text",
+          "label": "First headline",
+          "required": true
+        },
+        {
+          "id": "second",
+          "kind": "text",
+          "label": "Second headline",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "TTF proof",
+        "description": "Two live headlines with positions, pair adjustments and TTF reload comparison before export."
+      },
+      "acceptance": [
+        {
+          "id": "pair",
+          "given": {
+            "bmstyle": "bold",
+            "first": "WATER",
+            "second": "WAVE"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "WATER"
+            },
+            {
+              "kind": "contains",
+              "value": "WAVE"
+            },
+            {
+              "kind": "contains",
+              "value": "WA"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "This site loads its font libraries locally. Your text stays in this browser."
+    },
+    {
+      "id": "sheet-font",
+      "title": "Image to TTF",
+      "jtbd": "Segment a drawn alphabet image, map each shape to a character and convert the mapped outlines to a TTF file.",
+      "inputs": [
+        {
+          "id": "bmfile",
+          "kind": "file",
+          "label": "Alphabet sheet",
+          "required": true,
+          "typical": {
+            "kind": "photo",
+            "profile": "PNG sheet with isolated ink shapes"
+          }
+        },
+        {
+          "id": "bmorder",
+          "kind": "text",
+          "label": "Letter order",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "Mapped letters",
+        "description": "Ordered character proof from traced paths and a reloaded TTF for export."
+      },
+      "acceptance": [
+        {
+          "id": "map",
+          "given": {
+            "bmorder": "IL"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "IL"
+            },
+            {
+              "kind": "contains",
+              "value": "2 mapped"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "click",
+              "target": "Map in order"
+            }
+          ],
+          "files": {
+            "bmfile": {
+              "name": "ink.png",
+              "mimeType": "image/png",
+              "base64": "iVBORw0KGgoAAAANSUhEUgAAAFAAAAAyCAYAAADLLVz8AAABFklEQVR4AezaQQ6DMBBD0bj3v3O6nhGgGLcIxEdi4RKT6DHLfiZXJPAZXJEAgBHfGAACGAqE9eUJlDSk7Ts8w2Fd2t5T0mHvqofLgFcd6Gn7ABh+MQABDAXCOhMIYCgQ1t84gSFZrQNYPewEoE1WCwBWDzsBaJPVAoDVw04A2mS1AGD1sBOANlktAFg97ASgTVYLAFYPOwFok9XCQwDroe+UAAy/BoAAhgJhnQkEMBQI60wggKFAWGcCAQwFwjoTCGAoENaZwNsChgdbqUva/dOn5D9b2bOvYQK7iJkBNMH6cgC7iJkBNMH6cgC7iJkBNMH68mXAOefYu/tLf5n39vzH72fOvQx45uVv6AAYfmUAAQwFwvoXAAD//y14Z58AAAAGSURBVAMAU5GlNGHPpfwAAAAASUVORK5CYII="
+            }
+          }
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Your sheet stays here. The converter loads from this site."
+    },
+    {
+      "id": "logo-font",
+      "title": "Font From Logo",
+      "jtbd": "Trace an original wordmark, lock confirmed letters and generate a font for a revised headline with a per-letter difference report.",
+      "inputs": [
+        {
+          "id": "bmfile",
+          "kind": "file",
+          "label": "Original wordmark",
+          "required": true,
+          "typical": {
+            "kind": "photo",
+            "profile": "Original PNG wordmark with separate letters"
+          }
+        },
+        {
+          "id": "bmorder",
+          "kind": "text",
+          "label": "Original letters",
+          "required": true
+        },
+        {
+          "id": "revision",
+          "kind": "text",
+          "label": "Revised headline",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "Letter differences",
+        "description": "Locked originals and fitted additions by position in a typeable proof."
+      },
+      "acceptance": [
+        {
+          "id": "revise",
+          "given": {
+            "bmorder": "IL",
+            "revision": "ILL"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "ILL"
+            },
+            {
+              "kind": "contains",
+              "value": "2 locked"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "click",
+              "target": "Map in order"
+            },
+            {
+              "do": "click",
+              "target": "Lock mapped letters"
+            }
+          ],
+          "files": {
+            "bmfile": {
+              "name": "ink.png",
+              "mimeType": "image/png",
+              "base64": "iVBORw0KGgoAAAANSUhEUgAAAFAAAAAyCAYAAADLLVz8AAABFklEQVR4AezaQQ6DMBBD0bj3v3O6nhGgGLcIxEdi4RKT6DHLfiZXJPAZXJEAgBHfGAACGAqE9eUJlDSk7Ts8w2Fd2t5T0mHvqofLgFcd6Gn7ABh+MQABDAXCOhMIYCgQ1t84gSFZrQNYPewEoE1WCwBWDzsBaJPVAoDVw04A2mS1AGD1sBOANlktAFg97ASgTVYLAFYPOwFok9XCQwDroe+UAAy/BoAAhgJhnQkEMBQI60wggKFAWGcCAQwFwjoTCGAoENaZwNsChgdbqUva/dOn5D9b2bOvYQK7iJkBNMH6cgC7iJkBNMH6cgC7iJkBNMH68mXAOefYu/tLf5n39vzH72fOvQx45uVv6AAYfmUAAQwFwvoXAAD//y14Z58AAAAGSURBVAMAU5GlNGHPpfwAAAAASUVORK5CYII="
+            }
+          }
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Your wordmark stays on your device. Font code loads from this site."
+    },
+    {
+      "id": "hand-font",
+      "title": "Handwriting to Font",
+      "jtbd": "Split a handwriting scan, combine detached marks, align samples to a baseline and build a typeable font from mapped letters.",
+      "inputs": [
+        {
+          "id": "bmfile",
+          "kind": "file",
+          "label": "Handwriting scan",
+          "required": true,
+          "typical": {
+            "kind": "photo",
+            "profile": "PNG of handwritten letters including detached dots"
+          }
+        },
+        {
+          "id": "bmorder",
+          "kind": "text",
+          "label": "Letter order",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "Handwriting proof",
+        "description": "Baseline-aligned mapped letters with attached dots and typeable text."
+      },
+      "acceptance": [
+        {
+          "id": "dot",
+          "given": {
+            "bmorder": "iL"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "iL"
+            },
+            {
+              "kind": "contains",
+              "value": "2 mapped"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "click",
+              "target": "[data-shape]",
+              "nth": [
+                0,
+                1
+              ]
+            },
+            {
+              "do": "click",
+              "target": "Combine selected shapes"
+            },
+            {
+              "do": "click",
+              "target": "Map in order"
+            }
+          ],
+          "files": {
+            "bmfile": {
+              "name": "dot.png",
+              "mimeType": "image/png",
+              "base64": "iVBORw0KGgoAAAANSUhEUgAAAFAAAAAyCAYAAADLLVz8AAABHUlEQVR4Aeza0RKCIBRFUY7//8+Vr4w6F7da5naGB5IDuLgvldPLCwlMzQsJCIj4WhNQQCgA4+UKTNKS5Qb3sBlPltdMspm76mYZ8KoN3W0dAeGJCSggFIBxK1BAKADj5Qr8fGFsaw3u4er4oeuVAQ9d9Y8mExAepoACQgEYtwIFhAIwXq7AJF/5NQY+3+nxMuDpO7npAgLCgxNQQCgA41bgMwDhU54YtwIhroACQgEYtwIFhAIwbgUKCAVg3AoUEArAuBUoIBSAcSvwZwHhxirxZP1vhmT8XmXNfowV2IsM9gUcBOuHC9iLDPYFHATrhwvYiwz2BRwE64eXAdderpw/7yc9sj/Pf1Xbs+8y4J7Jn5AREJ6ygAJCARh/AwAA//8bpE7YAAAABklEQVQDAAWaujROphT9AAAAAElFTkSuQmCC"
+            }
+          }
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Your scan stays in this browser. Font code loads from this site."
+    },
+    {
+      "id": "check-font",
+      "title": "Font Quality Checker",
+      "jtbd": "Parse a TTF, OTF or WOFF2 font and test supplied text for missing characters and spacing collisions, reporting affected positions.",
+      "inputs": [
+        {
+          "id": "font",
+          "kind": "file",
+          "label": "Font file",
+          "required": true,
+          "typical": {
+            "kind": "document",
+            "profile": "Desktop TTF or OTF or compressed WOFF2"
+          }
+        },
+        {
+          "id": "copy",
+          "kind": "text",
+          "label": "Test text",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "Flagged positions",
+        "description": "Character map and contour collision findings by position, including spaces in the index."
+      },
+      "acceptance": [
+        {
+          "id": "missing",
+          "given": {
+            "copy": "IA"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Missing A at position 2"
+            },
+            {
+              "kind": "not-contains",
+              "value": "Missing I"
+            }
+          ],
+          "files": {
+            "font": {
+              "name": "ink.ttf",
+              "mimeType": "font/ttf",
+              "base64": "AAEAAAAJAIAAAwAQY21hcAAMAHwAAACcAAAALGdseWYTFjVwAAAAyAAAABhoZWFkX95DoQAAAOAAAAA2aGhlYQPqAZMAAAEYAAAAJGhtdHgDIAAAAAABPAAAAAhsb2NhAAwAAAAAAUQAAAAGbWF4cAAEAAUAAAFMAAAAIG5hbWUAggTHAAABbAAAABhwb3N0AAMAAAAAAYQAAAAgAAAAAQADAAEAAAAMAAQAIAAAAAQABAABAAAASf//AAAASf///7gAAQAAAAAAAQAAAAAAyAK8AAMAADEhESEAyP84ArwAAQAAAAEAAP+t0XlfDzz1AAMD6AAAAAAAAAAAAAAAAAAAAAAAAAAAAMgCvAAAAAgAAgAAAAAAAAABAAADIP84AAABkAAAAMgAyAABAAAAAAAAAAAAAAAAAAAAAgGQAAABkAAAAAAAAAAMAAAAAQAAAAIABAABAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAEAEgADAAEECQABAAYAAABJAG4AawADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+            }
+          }
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "This site supplies the parser. Your font and test text stay on your device."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Generate editable glyphs from style text, a reference image or a logo, overlay and lock originals, fit missing letters to new copy, adjust and repair spacing, preview real type and export rechecked TTF, OTF and WOFF2 files with a report.",
+      "Generate an installable English TTF from a style description, preview two headlines, flag missing characters by position, edit pair kerning and reload the versioned file to verify spacing before download.",
+      "Segment a drawn alphabet image, map each shape to a character and convert the mapped outlines to a TTF file.",
+      "Trace an original wordmark, lock confirmed letters and generate a font for a revised headline with a per-letter difference report.",
+      "Split a handwriting scan, combine detached marks, align samples to a baseline and build a typeable font from mapped letters.",
+      "Parse a TTF, OTF or WOFF2 font and test supplied text for missing characters and spacing collisions, reporting affected positions."
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "This site supplies the parser. Your font and test text stay on your device."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Generate editable glyphs from style text, a reference image or a logo, overlay and lock originals, fit missing letters to new copy, adjust and repair spacing, preview real type and export rechecked TTF, OTF and WOFF2 files with a report.","Generate an installable English TTF from a style description, preview two headlines, flag missing characters by position, edit pair kerning and reload the versioned file to verify spacing before download.","Segment a drawn alphabet image, map each shape to a character and convert the mapped outlines to a TTF file.","Trace an original wordmark, lock confirmed letters and generate a font for a revised headline with a per-letter difference report.","Split a handwriting scan, combine detached marks, align samples to a baseline and build a typeable font from mapped letters.","Parse a TTF, OTF or WOFF2 font and test supplied text for missing characters and spacing collisions, reporting affected positions."],"requiresAuth":true,"requiresBilling":false},
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"],"reviewPricing":true},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "6302908e4433a01ec89b16056ae397fcbc585327b6b93810e7661bcb8983640a",
   "assetPlan": [
-  {
-    "path": "/images/pair-gap.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "Two pairs of slanted strokes with different gaps.",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "proof",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": ""
-  },
-  {
-    "path": "/images/entities/exports.svg",
-    "subject": "Exports",
-    "purpose": "",
-    "alt": "Exports",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Exports",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cost-per-export.svg",
-    "subject": "Cost per export",
-    "purpose": "",
-    "alt": "Cost per export",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Cost per export",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/formats-per-export.svg",
-    "subject": "Formats per export",
-    "purpose": "",
-    "alt": "Formats per export",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Formats per export",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/letter-by-letter-reports-per-export.svg",
-    "subject": "Letter-by-letter reports per export",
-    "purpose": "",
-    "alt": "Letter-by-letter reports per export",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Letter-by-letter reports per export",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/pair-gap.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "Two pairs of slanted strokes with different gaps.",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "proof",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/entities/exports.svg",
+      "subject": "Exports",
+      "purpose": "",
+      "alt": "Exports",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Exports",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cost-per-export.svg",
+      "subject": "Cost per export",
+      "purpose": "",
+      "alt": "Cost per export",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Cost per export",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/formats-per-export.svg",
+      "subject": "Formats per export",
+      "purpose": "",
+      "alt": "Formats per export",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Formats per export",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/letter-by-letter-reports-per-export.svg",
+      "subject": "Letter-by-letter reports per export",
+      "purpose": "",
+      "alt": "Letter-by-letter reports per export",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Letter-by-letter reports per export",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#53E6BB;--surface:#FFFFFF;--surface-alt:#DDF9F1;--text:#092821;--accent:#004738;--on-accent:#FFFFFF;--secondary:#92214B;--line:#497568;--radius:20px}body{background:var(--background);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.55}h1,h2,h3,.ss-brand{font-family:'Manrope',sans-serif;font-weight:700;text-wrap:balance}p{text-wrap:pretty}a{color:inherit;text-decoration:underline}a:hover{color:#00362A}.ss-tool{background:var(--surface);border-radius:var(--radius)}input,textarea,select,.ss-secondary{box-sizing:border-box;background:white;color:var(--text);border:2px solid var(--line);border-radius:8px;font:inherit}select{appearance:none}input[type=range],input[type=checkbox]{accent-color:var(--accent)}.ss-drop{border:2px dashed var(--line);border-radius:8px}.ss-drop.is-over,.ss-drop:hover,input:hover,select:hover,textarea:hover,.ss-secondary:hover{background:var(--surface-alt);border-color:var(--accent);border-style:solid}.ss-primary{background:var(--accent);color:white;border-radius:8px;font-weight:700}.ss-primary:hover{background:#003327}.ss-primary:active{background:#001F18;transform:translateY(2px)}.ss-secondary:active{background:#9ADCC8}:focus-visible{outline:3px solid var(--text);outline-offset:3px}:disabled,.ss-primary[aria-disabled=true]{background:#C0DFD6;color:#25483F;border-color:#65877D;cursor:not-allowed}button{transition:background-color .15s ease-out,transform .15s ease-out}td,output{font-variant-numeric:tabular-nums}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;transform:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "build-font",
-    "desktop-font",
-    "sheet-font",
-    "logo-font",
-    "hand-font",
-    "check-font"
+    "executableCapabilityIds": [
+      "build-font",
+      "desktop-font",
+      "sheet-font",
+      "logo-font",
+      "hand-font",
+      "check-font"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap"],
   "ogImage": "/images/pair-gap.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Build a font",
-    "links": [
-      {
-        "label": "AI Font Generator",
-        "href": "/"
-      },
-      {
-        "label": "Font From Image",
-        "href": "/ai-font-generator-from-image/"
-      },
-      {
-        "label": "TTF Generator",
-        "href": "/ai-font-generator-ttf/"
-      },
-      {
-        "label": "Image to TTF",
-        "href": "/image-to-ttf/"
-      },
-      {
-        "label": "Font From Logo",
-        "href": "/create-font-from-logo/"
-      },
-      {
-        "label": "Handwriting to Font",
-        "href": "/handwriting-to-font/"
-      },
-      {
-        "label": "Font Quality Checker",
-        "href": "/font-quality-checker/"
-      }
-    ]
-  },
-  {
-    "title": "Support",
-    "links": [
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      },
-      {
-        "label": "About",
-        "href": "/about/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      },
-      {
-        "label": "Refund request",
-        "href": "/refund/"
-      }
-    ]
-  },
-  {
-    "title": "Policies",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Refunds",
-        "href": "/refunds/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      }
-    ]
+    {
+      "title": "Build a font",
+      "links": [
+        {
+          "label": "AI Font Generator",
+          "href": "/"
+        },
+        {
+          "label": "Font From Image",
+          "href": "/ai-font-generator-from-image/"
+        },
+        {
+          "label": "TTF Generator",
+          "href": "/ai-font-generator-ttf/"
+        },
+        {
+          "label": "Image to TTF",
+          "href": "/image-to-ttf/"
+        },
+        {
+          "label": "Font From Logo",
+          "href": "/create-font-from-logo/"
+        },
+        {
+          "label": "Handwriting to Font",
+          "href": "/handwriting-to-font/"
+        },
+        {
+          "label": "Font Quality Checker",
+          "href": "/font-quality-checker/"
+        }
+      ]
+    },
+    {
+      "title": "Support",
+      "links": [
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Refund request",
+          "href": "/refund/"
+        }
+      ]
+    },
+    {
+      "title": "Policies",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Refunds",
+          "href": "/refunds/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "BuildMyFont is independently run by its owner. Use only lettering you have permission to adapt.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
+    ],
+    "reviewPricing": true
   }
-],
-  "footerNote": "BuildMyFont is independently run by its owner. Use only lettering you have permission to adapt."
 }
