@@ -15,7 +15,7 @@ function Table({table,u}:{table:NonNullable<NativeRouteProps['content']['section
 
 function SectionBody({section,u}:{section:NativeRouteProps['content']['sections'][number];u:ReturnType<typeof uiStringsFor>}){return <>
   <p>{inlineLinks(section.body)}</p>
-  {section.items&&(section.id==='plans'?<div className="ss-stack">{section.items.map(item=><Plans key={item.title}><PlanCard name={item.title} price={item.body.split('. ')[0]} features={[<div key="description" className="ss-flow"><p>{inlineLinks(item.body)}</p></div>]} action={item.title === 'Free' ? <a href="#tool">Try the font maker</a> : <span className="ss-plan-note">Coming soon</span>}/></Plans>)}</div>:<Points items={section.items.map(item=>({title:item.title,text:inlineLinks(item.body)}))}/>)}
+  {section.items&&(section.id==='plans'?<div className="ss-stack">{section.items.map(item=><Plans key={item.title}><PlanCard name={item.title} price={item.body.split('. ')[0]} features={[<div key="description" className="ss-detail"><p>{inlineLinks(item.body)}</p></div>]} action={item.title === 'Free' ? <a href="#tool">Try the font maker</a> : <span className="ss-plan-note">Coming soon</span>}/></Plans>)}</div>:<Points items={section.items.map(item=>({title:item.title,text:inlineLinks(item.body)}))}/>)}
   {section.steps&&<Points ordered items={section.steps.map(item=>({title:item.title,text:inlineLinks(item.body)}))}/>}
   {section.table&&<Table table={section.table} u={u}/>} 
 </>}
