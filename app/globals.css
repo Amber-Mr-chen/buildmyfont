@@ -70,3 +70,5 @@
 .studio,.studio fieldset,.studio .pick{min-width:0;max-width:100%;box-sizing:border-box}
 .studio .specimen:is([data-layout=square],[data-layout=portrait]){display:grid;align-content:center;max-width:100%;width:240px;margin-inline:auto;aspect-ratio:1}
 .studio .specimen[data-layout=portrait]{aspect-ratio:3/4}
+
+.ss-plan-features p { text-wrap: balance; }
